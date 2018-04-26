@@ -12,8 +12,8 @@ We also have cryptonight-coin developers on our discord server. Visit our [CK-di
 ## Coin list 
 * cryptonight-heavy coin
 1. [Haven (XHV)](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))
-2. [Solace (Solace)](#)
-3. [Sumo (Sumo)](#)
+2. [Solace (Solace)](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))
+3. [Sumo (Sumo)](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO))
 
 * cryptonight-variant1 coin
 1. Graft (GRFT)
