@@ -9,5 +9,8 @@ Did we mention our pools are zero fee? Absolutely zero. Always. How can we do th
 
 We also have cryptonight-coin developers on our discord server. Visit our [CK-discord-server](https://discord.gg/8mxZhxe) to hang out for a bit. Share ideas or just gather information. We have no secrets. 
 
-## Coin list with their variant
-***
+## Coin list 
+* cryptonight-heavy coin
+Haven
+Solace
+Sumo
