@@ -14,3 +14,8 @@ We also have cryptonight-coin developers on our discord server. Visit our [CK-di
 1. Haven (XHV)
 2. Solace (Solace)
 3. Sumo (Sumo)
+
+* cryptonight-variant1 coin
+1. 
+2. 
+3. 
