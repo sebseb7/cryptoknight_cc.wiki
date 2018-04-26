@@ -1,7 +1,7 @@
 ![CryptoKnight](https://pbs.twimg.com/profile_banners/362791734/1520516307/1500x500)
 # Welcome to the CryptoKnight-pools wiki
 
-We have stable zero-fee cryptonote pools. We are a collection of miners known as the CryptoCoinClan (CCC). We share information about new coin launches. We share ideas and launch new pools by vote for our members. 
+We have stable zero-fee cryptonote pools. We are a collection of miners known as the CryptoCoinClan (CCC). We share information about new coin launches. We share ideas and launch new pools by using vote-system for our members. 
 
 We focus on Cryptonight coins due to the ease of pointing miners from one coin to another. We allow and encourage NiceHash and each coin has a dedicated port for NiceHash rentals. 
 
