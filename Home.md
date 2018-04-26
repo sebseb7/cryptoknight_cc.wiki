@@ -24,3 +24,6 @@ We also have cryptonight-coin developers on our discord server. Visit our [CK-di
 * cryptonight-lite-variant1 coin
 1. [Turtle (TRTL)](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL))
 2. [Triton (TRIT)](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))
+
+* cryptonight-lite-ibpc coin
+1. [Interplanetary Broadcast Coin (IPBC)](#)
