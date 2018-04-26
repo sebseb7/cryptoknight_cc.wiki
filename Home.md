@@ -16,6 +16,7 @@ We also have cryptonight-coin developers on our discord server. Visit our [CK-di
 3. Sumo (Sumo)
 
 * cryptonight-variant1 coin
-1. 
-2. 
-3. 
+1. Graft (GRFT)
+2. Intense (ITNS)
+3. Italo (ITA)
+4. Stellite (XTL)
