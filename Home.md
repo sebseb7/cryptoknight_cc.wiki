@@ -21,7 +21,8 @@ We also have cryptonight-coin developers on our discord server. Visit our [CK-di
 1. [Graft (GRFT)](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))
 2. [Intense (ITNS)](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))
 3. [Italo (ITA)](https://github.com/sebseb7/cryptoknight_cc/wiki/Italo-(ITA))
-4. [Stellite (XTL)](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))
+4. [Lines (LNS)](#)
+5. [Stellite (XTL)](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))
 
 * cryptonight-lite-variant1 coin
 1. [Turtle (TRTL)](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL))
