@@ -1,5 +1,5 @@
 ![CryptoKnight](https://pbs.twimg.com/profile_banners/362791734/1520516307/1500x500)
-# Welcome to the CryptoKnight-pools wikipedia
+<h1 align="center">Welcome to the CryptoKnight-pools wikipedia</h1>
 
 We have stable zero-fee cryptonote pools. We are a collection of miners known as the CryptoCoinClan (CCC). We share information about new coin launches. We share ideas and launch new pools by using vote-system for our members. 
 
