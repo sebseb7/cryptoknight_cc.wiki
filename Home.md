@@ -9,20 +9,9 @@ We also have cryptonight-coin developers on our discord server. Visit our [CK-di
 
 | Cryptonight | Cryptonight-Heavy | Cryptonight-Variant1 | Cryptonight-Lite-Variant1 | Cryptonight-Lite-IPBC |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | IPBC |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  | |
+| XAO | XHV | GRFT | TRIT | IPBC |
+| B2B | SOLACE | ITNS | TRTL | |
+| BBS | SUMO | ITA | | |
+| BTCN | | LNS | | |
+| CREP | | XTL | | |
+| DERO | | | | |
