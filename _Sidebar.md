@@ -41,4 +41,9 @@
 16. [TRKC](#)
 17. [XUN](#)
 
-[**Software Miners**](#)
+**Coin list**
+1. [XMR-stak](#)
+2. [XMRig](#)
+3. [Cast-XMR](#)
+4. [SRB-miner](#)
+5. [IPBC-miner](#)
