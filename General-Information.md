@@ -1,3 +1,4 @@
+![CryptoKnight](https://pbs.twimg.com/profile_banners/362791734/1520516307/1500x500)
 <h1 align="center">General Information</h1>
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed varius felis nunc. Nulla in tortor pulvinar, maximus enim et, rutrum elit. Maecenas imperdiet lacus arcu, egestas condimentum turpis feugiat ut. Aliquam et volutpat tortor, quis aliquam nisl. Curabitur rutrum eu nunc id efficitur. Nulla non vulputate ante, a congue massa. Nunc sit amet mauris et libero ultrices iaculis.
