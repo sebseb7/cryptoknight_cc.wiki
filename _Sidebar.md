@@ -41,4 +41,4 @@
 16. [TRKC](#)
 17. [XUN](#)
 
-[**Software Miners**](https://github.com/sebseb7/cryptoknight_cc/wiki/General-Information)
+[**Software Miners**](#)
