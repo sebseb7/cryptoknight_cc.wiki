@@ -1,5 +1,7 @@
 [**Homepage**](https://github.com/sebseb7/cryptoknight_cc/wiki)
 
+[**General Information**](https://github.com/sebseb7/cryptoknight_cc/wiki/General-Information)
+
 **Coin list**
 * cryptonight-heavy coin
 1. [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))
