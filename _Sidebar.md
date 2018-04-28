@@ -16,12 +16,12 @@
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
 ~[XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
-* cryptonight-lite-variant1 coin
-1. [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL))
-2. [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))
+* cryptonight-lite-variant1 coin<br>
+~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL))<br>
+~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
 
-* cryptonight-lite-ibpc coin
-1. [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))
+* cryptonight-lite-ibpc coin<br>
+~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
 
 * cryptonight coin
 1. [XAO](#)
