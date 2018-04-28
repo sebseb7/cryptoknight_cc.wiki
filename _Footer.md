@@ -1,3 +1,3 @@
-<p align="center">CryptoKnight-Pools Production</p>
+CryptoKnight-Pools Production
 
-Tech Wiki | [Discord](https://discord.gg/8mxZhxe) | Null | Null
+[GitHub-tech](https://github.com/sebseb7) | [Wiki-tech](https://github.com/sebseb7/cryptoknight_cc/wiki) | [Discord-server](https://discord.gg/8mxZhxe) | [Twitter](https://twitter.com/CryptoKnight_cc) | [Facebook](https://www.facebook.com/kryptokoinklan/)
