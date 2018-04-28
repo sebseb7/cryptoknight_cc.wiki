@@ -3,18 +3,18 @@
 [**General Information**](https://github.com/sebseb7/cryptoknight_cc/wiki/General-Information)
 
 **Coin list**
-* cryptonight-heavy coin
-1. [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))
-2. [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))
-3. [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO))
-4. [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))
+* cryptonight-heavy coin<br>
+~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))<br>
+~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
+~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO))<br>
+~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 
-* cryptonight-variant1 coin
-1. [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))
-2. [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))
-3. [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italo-(ITA))
-4. [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))
-5. [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))
+* cryptonight-variant1 coin<br>
+~ [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))<br>
+~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
+~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italo-(ITA))<br>
+~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
+~[XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * cryptonight-lite-variant1 coin
 1. [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL))
