@@ -1,1 +1,1 @@
-Solace (SOLACE)
+![Solace](http://www.ubudcoffeeculture.com/images-backup/Solace.jpg)
