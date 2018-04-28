@@ -7,12 +7,17 @@ Mauris posuere condimentum nisl, a consequat leo accumsan in. Curabitur lacinia 
 
 Cras quis efficitur felis. Integer finibus sem varius, venenatis justo vel, bibendum orci. Integer venenatis rutrum mauris ut convallis. Pellentesque id ante eu nisi condimentum tristique. Curabitur ac gravida eros, in iaculis nisi. Suspendisse sed nibh leo. Pellentesque eget pellentesque massa, at luctus turpis. Aenean aliquam, sapien a cursus bibendum, quam ex suscipit nibh, ac porttitor sem arcu et magna. Etiam suscipit volutpat lectus.
 
+| Cryptonight-Heavy | Cryptonight-Variant1 |
+| ------------- | ------------- |
+| [XAO](#) | [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV)) |
+| [BBS](#) | [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE)) |
 
-| Cryptonight | Cryptonight-Heavy | Cryptonight-Variant1 | Cryptonight-Lite-Variant1 | Cryptonight-Lite-IPBC |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| [XAO](#) | [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV)) | [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT)) | [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))| IPBC |
-| [BBS](#) | [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE)) | [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS)) | [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL)) | |
-| [B2B](#) | [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO)) | [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italo-(ITA)) | | |
-| [BTCN](#) | | [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS)) | | |
-| [CREP](#) | | [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL)) | | |
-| [DERO](#)| | | | |
+| Cryptonight-Lite-Variant1 | Cryptonight-Lite-IPBC |
+| ------------- | ------------- |
+| [XAO](#) | [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV)) |
+| [BBS](#) | [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE)) |
+
+| Cryptonight | Cryptonight-RESERVED |
+| ------------- | ------------- |
+| [XAO](#) | |
+| [BBS](#) | |
