@@ -14,7 +14,7 @@
 ~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italo-(ITA))<br>
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
-~[XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
+~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * cryptonight-lite-variant1 coin<br>
 ~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL))<br>
