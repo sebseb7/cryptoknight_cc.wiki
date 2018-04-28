@@ -7,6 +7,7 @@
 1. [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))
 2. [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))
 3. [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO))
+4. [OMB](#)
 
 * cryptonight-variant1 coin
 1. [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))
@@ -20,7 +21,7 @@
 2. [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))
 
 * cryptonight-lite-ibpc coin
-1. [IPBC](#)
+1. [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))
 
 * cryptonight coin
 1. [XAO](#)
@@ -36,10 +37,9 @@
 11. [KRB](#)
 12. [MSR](#)
 13. [NBR](#)
-14. [OMB](#)
-15. [QWC](#)
-16. [TRKC](#)
-17. [XUN](#)
+14. [QWC](#)
+15. [TRKC](#)
+16. [XUN](#)
 
 **Software Miners**
 1. [XMR-stak](#)
