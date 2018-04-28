@@ -1,5 +1,6 @@
 ![Haven-Protocol](http://www.ubudcoffeeculture.com/images-backup/Haven-Protocol.jpg)
 
+## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
 [Haven Mining Pool](http://cryptoknight.cc/haven/)<br>
 Supply: 18,400,000 coins before tail emission<br>
@@ -13,3 +14,11 @@ Maturity depth: 60 blocks<br>
 [Haven Blockchain explorer](https://explorer.havenprotocol.com/)<br>
 [Haven Twitter](https://twitter.com/HavenProtocol)<br>
 [Haven Telegram](https://t.me/joinchat/HiBY_0WaUTuXMYjQEPUkTA)<br>
+
+## Haven Wallet
+[Windows CLI + GUI (64-bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-gui-windows-2.1.0.zip) <br>
+[Mac OSX GUI (64bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-gui-mac-osx-2.0.0.zip)<br>
+[Mac OSX CLI (64bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-cli-mac-osx-2.0.0.zip)<br>
+[Linux CLI (64-bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-cli-linux-x64-2.0.0.zip)<br>
+
+## Compatible Software Miners
