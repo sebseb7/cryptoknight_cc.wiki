@@ -12,7 +12,7 @@
 1. [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))
 2. [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))
 3. [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italo-(ITA))
-4. [LNS](#)
+4. [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))
 5. [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))
 
 * cryptonight-lite-variant1 coin
