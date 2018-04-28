@@ -7,7 +7,7 @@
 1. [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))
 2. [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))
 3. [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO))
-4. [OMB](#)
+4. [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))
 
 * cryptonight-variant1 coin
 1. [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))
