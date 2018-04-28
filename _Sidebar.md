@@ -47,3 +47,4 @@
 3. [Cast-XMR](#)
 4. [SRB-miner](#)
 5. [IPBC-miner](#)
+6. [CCminer-cryptonight](#)
