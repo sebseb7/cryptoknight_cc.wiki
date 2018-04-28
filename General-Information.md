@@ -10,9 +10,9 @@ Cras quis efficitur felis. Integer finibus sem varius, venenatis justo vel, bibe
 
 | Cryptonight | Cryptonight-Heavy | Cryptonight-Variant1 | Cryptonight-Lite-Variant1 | Cryptonight-Lite-IPBC |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| XAO | XHV | GRFT | TRIT | IPBC |
-| B2B | SOLACE | ITNS | TRTL | |
-| BBS | SUMO | ITA | | |
-| BTCN | | LNS | | |
-| CREP | | XTL | | |
-| DERO | | | | |
+| [XAO](#) | [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV)) | GRFT | [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))| IPBC |
+| [BBS](#) | [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE)) | ITNS | [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL)) | |
+| [B2B](#) | [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO)) | ITA | | |
+| [BTCN](#) | | LNS | | |
+| [CREP](#) | | XTL | | |
+| [DERO](#)| | | | |
