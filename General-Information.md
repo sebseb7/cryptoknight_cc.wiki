@@ -12,7 +12,7 @@ Cras quis efficitur felis. Integer finibus sem varius, venenatis justo vel, bibe
 | Alloy (XAO) | Haven (XHV) | Graft (GRFT) | Triton (TRIT) | Interplanetary Broadcast Coin (IPBC) |
 | BBScoin (BBS) | Solace (SOLACE) | Intense (ITNS) | Turtle (TRTL) | |
 | B2B (B2B) | Sumo (SUMO) | Italo (ITA) | | |
-| BitcoinNote (BTCN) | | Lines (LNS) | | |
+| BitcoinNote (BTCN) | Ombre (OMB) | Lines (LNS) | | |
 | Crep (CREP) | | Stellite (XTL) | | |
 | Dero (DERO) | | | | |
 | Dinasty (DCY) | | | | |
@@ -22,5 +22,6 @@ Cras quis efficitur felis. Integer finibus sem varius, venenatis justo vel, bibe
 | Karbo (KRB) | | | | |
 | Masari (MSR) | | | | |
 | Niobio (NBR) | | | | |
-| Niobio (NBR) | | | | |
-| Niobio (NBR) | | | | |
+| Qwertycoin (QWC) | | | | |
+| Truckcoin (TRKC) | | | | |
+| Ultranote (XUN) | | | | |
