@@ -1,1 +1,1 @@
-Stellite (XTL)
+![Stellite](http://www.ubudcoffeeculture.com/images-backup/Stellite.jpg)
