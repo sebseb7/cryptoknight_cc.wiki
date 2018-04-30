@@ -3,31 +3,30 @@
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
 [Graft Mining Pool](http://cryptoknight.cc/graft/)<br>
-Supply: 184,470,000,000<br>
+Supply: 1,844,674,400<br>
 Blocktime: 120 second<br>
 Maturity depth: 60 blocks<br>
 Estimate balance unlocked:<br>
 Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
-[Graft Website](https://bbscoin.xyz/)<br>
-[Graft Forum](https://forum.bbscoin.xyz/)<br>
-[Graft Whitepaper](https://bbscoin.xyz/docs/Whitepaper_v1.0.0.pdf)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2861067.0)<br>
-[Graft Source code](https://github.com/bbscoin)<br>
-[Graft Blockchain explorer](https://explorer.bbscoin.xyz/)<br>
-[Graft Twitter](https://twitter.com/bbscoin_xyz)<br>
-[Graft Reddit](https://www.reddit.com/r/BBSCoin/)<br>
-[Graft Discord server](https://discord.gg/SDTJQfK)<br>
-[Graft Telegram](https://t.me/bbscoin)<br>
+[Graft Website](https://www.graft.network/)<br>
+[Graft Forum](https://www.graft.network/forum/)<br>
+[Graft Whitepaper](https://www.graft.network/wp-content/uploads/2018/02/Graft-White-Paper-1.2.pdf)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2115188)<br>
+[Graft Source code](https://github.com/graft-project/)<br>
+[Graft Blockchain explorer](https://blockexplorer.graft.network/)<br>
+[Graft Twitter](https://twitter.com/graftnetwork)<br>
+[Graft Facebook](https://www.facebook.com/Graft-460292407666720/)<br>
+[Graft Reddit](https://www.reddit.com/r/Graft/)<br>
+[Graft Discord server](#) (NULL)<br>
+[Graft Telegram](https://t.me/joinchat/EneBw0RALAOjkSL2mdt2Gw)<br>
+[Graft Steemit](https://steemit.com/@graft)<br>
+[Graft LinkedIn](https://www.linkedin.com/company-beta/24791196/)<br>
+[Graft Medium](https://medium.com/@graftnetwork)<br>
 
-## BBScoin Wallet
-[Windows-64bit-Wallet](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_win_x64_v3.0.1.zip)<br>
-[Windows-64bit-RPC-Service-and-Miner](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_win_x64_v3.0.1.zip)<br>
-[Pre-built-for-Ubuntu-16.04-64bit](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_ubuntu_16_04_v3.0.1.tar.gz)<br>
-[Pre-built-for-CentOS_7-64bit](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_centos_7_v3.0.1.tar.gz)<br>
-[Wallet-for-OSX_10.12](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_macOS_10.12_v3.0.1.zip)<br>
-[RPC-Service-and-Miner-for-OSX_10.12](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_macOS_10.12_v3_0_1.zip)<br>
-[Wallet-for-OSX_10.13](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_macOS_10.13_v3.0.1.zip)<br>
-[RPC-Service-and-Miner-for-OSX_10.13](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_macOS_10.13_v3_0_1.zip)<br>
+## Graft Wallet
+[Windows-64bit-Wallet](#)<br>
+[Windows-64bit-Wallet](#)<br>
+[Windows-64bit-Wallet](#)<br>
 
 ## Compatible Software Miners
 Null<br>
