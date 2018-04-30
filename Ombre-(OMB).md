@@ -25,3 +25,9 @@ Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on networ
 [CLI-Wallet-binaries](https://github.com/ombre-projects/ombre/releases) (Windows / Linux)<br>
 
 ## Compatible Software Miners
+Null
+Null
+
+## Ombre Exchanges
+[Stocks Exchanges](https://stocks.exchange/trade/OMB/BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-OMB)<br>
