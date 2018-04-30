@@ -1,1 +1,0 @@
-![Sumo](http://www.ubudcoffeeculture.com/images-backup/Sumo.jpg)

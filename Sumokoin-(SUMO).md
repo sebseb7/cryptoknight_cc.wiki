@@ -1,0 +1,31 @@
+![Sumo](http://www.ubudcoffeeculture.com/images-backup/Sumo.jpg)
+
+## Short Information
+Mining Algorithm: Cryptonight-Heavy<br>
+[Sumo Mining Pool](http://cryptoknight.cc/sumo/)<br>
+Supply: 88,888,888 coins in 20 years, then 263,000 coins each year for inflation<br>
+Blocktime: 240 second<br>
+Maturity depth: 60 blocks<br>
+Estimate balance unlocked:<br>
+Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on network)<br>
+[Sumo Website](https://www.sumokoin.org/)<br>
+[Sumo Whitepaper (on their website)](https://www.sumokoin.org/)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=1905086.0)<br>
+[Sumo Discord server (NULL)](#)<br>
+[Sumo Discord Medium](https://medium.com/sumokoin)<br>
+[Sumo Source code](https://gitlab.com/sumoprojects/sumokoin)<br>
+[Sumo Blockchain explorer](https://explorer.sumokoin.com/)<br>
+[Sumo Twitter](https://twitter.com/sumokoin)<br>
+[Sumo Telegram](https://t.me/joinchat/F8RH2kPmFCnA-igHBKSCAA)<br>
+[Sumo Facebook](https://www.facebook.com/sumokoin)<br>
+
+## Sumo Wallet
+[Release-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases)<br>
+[Windows-64bit-GUI-Wallet-Installer](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w64install.exe)<br>
+[Windows-64bit-GUI-Wallet-Zip](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w64.zip)<br>
+[Windows-32bit-GUI-Wallet-Installer](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w32install.exe)<br>
+[Windows-32bit-GUI-Wallet-Zip](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w32.zip)<br>
+[Mac-OS_X-64bit-GUI-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4.dmg)<br>
+[Linux-64bit-GUI-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-Linux-x64.tar.bz2) (tested on Ubuntu 16.04/17.04, Mint 18.2 Cinnamon, Fedora 26)<br>
+
+## Compatible Software Miners
