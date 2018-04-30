@@ -21,9 +21,7 @@ Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on networ
 [Ombre Web Miner](https://ombreminer.com/)<br>
 
 ## Ombre Wallet
-[GUI-Wallet](https://github.com/schmeckles22/SolaceCoin-GUI-Wallet/releases/download/v1.1.1/SolaceGUI-v1.1.1.zip) <br>
-[Releases-Wallet](https://github.com/schmeckles22/SolaceCoin/releases) <br>
-[Windows-x64-CLI-Wallet](https://github.com/schmeckles22/SolaceCoin/releases/download/v0.2.1.0/solace-win64-0.2.1.zip) <br>
-[Linux-x64-CLI-Wallet](https://github.com/schmeckles22/SolaceCoin/releases/download/v0.2.1.0/solace-linux-0.2.1.tar.gz) <br>
+[GUI-Wallet](https://github.com/ombre-projects/OmbreGUIWallet/releases) (Windows / Linux)<br>
+[CLI-Wallet-binaries](https://github.com/ombre-projects/ombre/releases) (Windows / Linux)<br>
 
 ## Compatible Software Miners
