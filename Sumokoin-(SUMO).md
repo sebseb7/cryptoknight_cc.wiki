@@ -29,3 +29,9 @@ Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on netwo
 [Linux-64bit-GUI-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-Linux-x64.tar.bz2) (tested on Ubuntu 16.04/17.04, Mint 18.2 Cinnamon, Fedora 26)<br>
 
 ## Compatible Software Miners
+Null<br>
+Null<br>
+
+## Ombre Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_SUMO)<br>
+[Cryptopia](https://www.cryptopia.co.nz/Exchange?market=SUMO_BTC)<br>
