@@ -25,21 +25,21 @@
 ~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
 
 * cryptonight coin
-1. [XAO](#)
-3. [B2B](#)
-4. [BTCN](#)
-5. [CREP](#)
-6. [DERO](#)
-7. [DCY](#)
-8. [EDL](#)
-9. [ELYA](#)
-10. [IRD](#)
-11. [KRB](#)
-12. [MSR](#)
-13. [NBR](#)
-14. [QWC](#)
-15. [TRKC](#)
-16. [XUN](#)
+~ [XAO](#)<br>
+~ [B2B](#)<br>
+~ [BTCN](#)<br>
+~ [CREP](#)<br>
+~ [DERO](#)<br>
+~ [DCY](#)<br>
+~ [EDL](#)<br>
+~ [ELYA](#)<br>
+~ [IRD](#)<br>
+~ [KRB](#)<br>
+~ [MSR](#)<br>
+~ [NBR](#)<br>
+~ [QWC](#)<br>
+~ [TRKC](#)<br>
+~ [XUN](#)<br>
 
 **Software Miners**
 1. [XMR-stak](#)
