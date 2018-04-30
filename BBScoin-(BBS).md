@@ -25,8 +25,14 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [BBScoin Telegram](https://t.me/bbscoin_cn) (Chinese)<br>
 
 ## BBScoin Wallet
-[GUI-Wallet](https://github.com/ombre-projects/OmbreGUIWallet/releases) (Windows / Linux)<br>
-[CLI-Wallet-binaries](https://github.com/ombre-projects/ombre/releases) (Windows / Linux)<br>
+[Windows-64bit-Wallet](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_win_x64_v3.0.1.zip)<br>
+[Windows-64bit-RPC-Service-and-Miner](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_win_x64_v3.0.1.zip)<br>
+[Pre-built-for-Ubuntu-16.04-64bit](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_ubuntu_16_04_v3.0.1.tar.gz)<br>
+[Pre-built-for-CentOS_7-64bit](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_centos_7_v3.0.1.tar.gz)<br>
+[Wallet-for-OSX_10.12](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_macOS_10.12_v3.0.1.zip)<br>
+[RPC-Service-and-Miner-for-OSX_10.12](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_macOS_10.12_v3_0_1.zip)<br>
+[Wallet-for-OSX_10.13](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_macOS_10.13_v3.0.1.zip)<br>
+[RPC-Service-and-Miner-for-OSX_10.13](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_macOS_10.13_v3_0_1.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
