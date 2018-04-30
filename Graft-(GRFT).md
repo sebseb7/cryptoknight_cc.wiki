@@ -1,1 +1,38 @@
 ![Graft](http://www.ubudcoffeeculture.com/images-backup/Graft.jpg)
+
+## Short Information
+Mining Algorithm: Cryptonight-Variant1<br>
+[Graft Mining Pool](http://cryptoknight.cc/graft/)<br>
+Supply: 184,470,000,000<br>
+Blocktime: 120 second<br>
+Maturity depth: 60 blocks<br>
+Estimate balance unlocked:<br>
+Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
+[Graft Website](https://bbscoin.xyz/)<br>
+[Graft Forum](https://forum.bbscoin.xyz/)<br>
+[Graft Whitepaper](https://bbscoin.xyz/docs/Whitepaper_v1.0.0.pdf)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2861067.0)<br>
+[Graft Source code](https://github.com/bbscoin)<br>
+[Graft Blockchain explorer](https://explorer.bbscoin.xyz/)<br>
+[Graft Twitter](https://twitter.com/bbscoin_xyz)<br>
+[Graft Reddit](https://www.reddit.com/r/BBSCoin/)<br>
+[Graft Discord server](https://discord.gg/SDTJQfK)<br>
+[Graft Telegram](https://t.me/bbscoin)<br>
+
+## BBScoin Wallet
+[Windows-64bit-Wallet](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_win_x64_v3.0.1.zip)<br>
+[Windows-64bit-RPC-Service-and-Miner](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_win_x64_v3.0.1.zip)<br>
+[Pre-built-for-Ubuntu-16.04-64bit](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_ubuntu_16_04_v3.0.1.tar.gz)<br>
+[Pre-built-for-CentOS_7-64bit](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_centos_7_v3.0.1.tar.gz)<br>
+[Wallet-for-OSX_10.12](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_macOS_10.12_v3.0.1.zip)<br>
+[RPC-Service-and-Miner-for-OSX_10.12](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_macOS_10.12_v3_0_1.zip)<br>
+[Wallet-for-OSX_10.13](https://github.com/bbscoin/bbscoin-wallet/releases/download/v3.0.1/bbscoinwallet_macOS_10.13_v3.0.1.zip)<br>
+[RPC-Service-and-Miner-for-OSX_10.13](https://github.com/bbscoin/bbscoin/releases/download/v3.0.1/bbscoin_bins_macOS_10.13_v3_0_1.zip)<br>
+
+## Compatible Software Miners
+Null<br>
+Null<br>
+
+## Graft Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_BBS) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_BBS) (XMR pair)<br>
