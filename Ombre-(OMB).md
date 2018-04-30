@@ -6,7 +6,7 @@ Mining Algorithm: Cryptonight-Heavy<br>
 Supply: 1.000.000.000 (1 Billion) coins to be mined in the first 20 years.<br>
 Blocktime: 60 second<br>
 Maturity depth: 60 blocks<br>
-Estimate balance unlocked:<br>
+Estimate balance get unlocked:<br>
 Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on network)<br>
 [Ombre Website](https://www.ombre.io/)<br>
 [Ombre Whitepaper (NULL)](#)<br>
