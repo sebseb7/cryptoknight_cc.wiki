@@ -6,7 +6,7 @@ Mining Algorithm: Cryptonight-Variant1<br>
 Supply: 1,844,674,400<br>
 Blocktime: 120 second<br>
 Maturity depth: 60 blocks<br>
-Estimate balance unlocked:<br>
+Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
 [Graft Website](https://www.graft.network/)<br>
 [Graft Forum](https://www.graft.network/forum/)<br>
