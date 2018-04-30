@@ -39,6 +39,5 @@ Null<br>
 Null<br>
 
 ## BBScoin Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_OMB)<br>
-[Stocks Exchange](https://stocks.exchange/trade/OMB/BTC)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-OMB)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_BBS)<br>
+[Crex24](https://crex24.com/exchange/BBS-BTC)<br>
