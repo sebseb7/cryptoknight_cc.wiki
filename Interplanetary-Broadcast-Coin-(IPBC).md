@@ -1,1 +1,1 @@
-Interplanetary Broadcast Coin (IPBC)
+![IPBC](http://www.ubudcoffeeculture.com/images-backup/IPBC.jpg)
