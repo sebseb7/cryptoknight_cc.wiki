@@ -26,7 +26,6 @@
 
 * cryptonight coin
 1. [XAO](#)
-2. [BBS](#)
 3. [B2B](#)
 4. [BTCN](#)
 5. [CREP](#)
