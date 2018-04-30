@@ -29,4 +29,5 @@ Null<br>
 Null<br>
 
 ## Solace Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_SOLACE)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_SOLACE) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_SOLACE) (XMR pair)<br>
