@@ -6,7 +6,7 @@
 * cryptonight-heavy coin<br>
 ~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
-~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumo-(SUMO))<br>
+~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 
 * cryptonight-variant1 coin<br>
