@@ -21,9 +21,11 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Intense Slack](https://intense-coin.herokuapp.com/)<br>
 
 ## Intense Wallet
-[GUI-Wallet](#)<br>
-[GUI-Wallet](#)<br>
-[GUI-Wallet](#)<br>
+[Linux-GUI-Wallet-64bit](https://github.com/valiant1x/intensecoinwallet/releases/download/v2.0.1/intensecoin-gui-linux-v201.tar.xz)<br>
+[Linux-CLI-Wallet-64bit](https://github.com/valiant1x/intensecoin/releases/download/v2.0.1/intensecoin-cli-linux-v201.tar.xz)<br>
+[Windows-GUI-Wallet-64bit](https://github.com/valiant1x/intensecoinwallet/releases/download/v2.0.1/intensecoin-gui-win64-v201.zip)<br>
+[Windows-CLI-Wallet-64bit](https://github.com/valiant1x/intensecoin/releases/download/v2.0.1/intensecoin-cli-win64-v201.zip)<br>
+[Mac-Wallet](#) (Not yet updated)<br>
 
 ## Compatible Software Miners
 Null<br>
