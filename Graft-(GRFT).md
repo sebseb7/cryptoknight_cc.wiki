@@ -19,7 +19,7 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Graft Reddit](https://www.reddit.com/r/Graft/)<br>
 [Graft Discord server](#) (NULL)<br>
 [Graft Telegram](https://t.me/joinchat/EneBw0RALAOjkSL2mdt2Gw)<br>
-[Graft Steemit](https://steemit.com/@graft)<br>
+[Graft Steem](https://steemit.com/@graft)<br>
 [Graft LinkedIn](https://www.linkedin.com/company-beta/24791196/)<br>
 [Graft Medium](https://medium.com/@graftnetwork)<br>
 
