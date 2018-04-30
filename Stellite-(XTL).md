@@ -21,8 +21,12 @@ Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-15% depends on networ
 [Stellite Steem](https://steemit.com/@stellite)<br>
 
 ## Stellite Wallet
-[Windows-Wallet](#)<br>
-[Linux-Wallet](#)<br>
+[Linux-CLI-Wallet-64bit](https://github.com/stellitecoin/Stellite/releases/download/1.2.3.2/linux-x64-1.2.3.2.zip)<br>
+[Linux-GUI-Wallet-64bit](https://github.com/stellitecoin/StelliteGUI/releases/download/v0.0.8-1/Stellite-GUI-linux-x64-V0.0.8-1.tar.gz)<br>
+[MacOS-CLI-Wallet-64bit](https://github.com/stellitecoin/Stellite/releases/download/1.2.3.2/macOS-x64-1.2.3.2.zip)<br>
+[MacOS-GUI-Wallet-64bit](https://github.com/stellitecoin/StelliteGUI/releases/download/v0.0.8-1/StelliteGUI-macOS-v0.0.8-1.zip)<br>
+[Windows-CLI-Wallet-64bit](https://github.com/stellitecoin/Stellite/releases/download/1.2.3.2/Windows-x64-1.2.3.2.zip)<br>
+[Windows-GUI-Wallet-64bit](https://github.com/stellitecoin/StelliteGUI/releases/download/v0.0.8-1/StelliteGUI-win-V0.0.8-1.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
