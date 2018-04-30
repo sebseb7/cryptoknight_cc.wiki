@@ -12,7 +12,7 @@ Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on netwo
 [Sumo Whitepaper (on their website)](https://www.sumokoin.org/)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=1905086.0)<br>
 [Sumo Discord server (NULL)](#)<br>
-[Sumo Discord Medium](https://medium.com/sumokoin)<br>
+[Sumo Medium](https://medium.com/sumokoin)<br>
 [Sumo Source code](https://gitlab.com/sumoprojects/sumokoin)<br>
 [Sumo Blockchain explorer](https://explorer.sumokoin.com/)<br>
 [Sumo Twitter](https://twitter.com/sumokoin)<br>
