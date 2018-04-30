@@ -29,5 +29,6 @@ Null
 Null
 
 ## Ombre Exchanges
-[Stocks Exchanges](https://stocks.exchange/trade/OMB/BTC)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_OMB)<br>
+[Stocks Exchange](https://stocks.exchange/trade/OMB/BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-OMB)<br>
