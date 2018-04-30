@@ -1,7 +1,7 @@
 ![Triton](http://www.ubudcoffeeculture.com/images-backup/Triton.jpg)
 
 ## Short Information
-Mining Algorithm: Cryptonight-Variant1<br>
+Mining Algorithm: Cryptonight-Lite-Variant1<br>
 [Triton Mining Pool](http://cryptoknight.cc/triton/)<br>
 Supply: 84,000,000<br>
 Blocktime: 180 second<br>
