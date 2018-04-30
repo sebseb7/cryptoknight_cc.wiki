@@ -10,7 +10,7 @@ Estimate balance unlocked:<br>
 Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on network)<br>
 [Solace Website](https://www.solace-coin.com/)<br>
 [Solace Charity Funding Website](http://charity.solace-coin.com/)<br>
-[Solace Whitepaper](#)<br>
+[Solace Whitepaper (NULL)](#)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=3297659.0)<br>
 [Solace Discord server](https://discord.gg/83CNz32)<br>
 [Solace Source code](https://github.com/schmeckles22/)<br>
