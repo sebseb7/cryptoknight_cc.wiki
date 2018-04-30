@@ -32,6 +32,7 @@ Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on netwo
 Null<br>
 Null<br>
 
-## Ombre Exchanges
+## Sumo Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_SUMO)<br>
 [Cryptopia](https://www.cryptopia.co.nz/Exchange?market=SUMO_BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-SUMO)<br>
