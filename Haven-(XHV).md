@@ -28,5 +28,6 @@ Null<br>
 Null<br>
 
 ## Haven Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_XHV)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XHV) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_XHV) (XMR pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-XHV)<br>
