@@ -28,5 +28,5 @@ Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on networ
 Null
 Null
 
-## Ombre Exchanges
+## Solace Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_SOLACE)<br>
