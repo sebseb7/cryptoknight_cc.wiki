@@ -6,7 +6,7 @@ Mining Algorithm: Cryptonight-Heavy<br>
 Supply: 18,400,000 coins before tail emission<br>
 Blocktime: 120 second<br>
 Maturity depth: 60 blocks<br>
-Estimate balance unlocked:<br>
+Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
 [Haven Website](https://havenprotocol.com/)<br>
 [Haven Whitepaper](https://havenprotocol.com/static/media/haven_protocol_whitepaper.61e75a42.pdf)<br>
