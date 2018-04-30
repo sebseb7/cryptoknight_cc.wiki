@@ -18,7 +18,7 @@
 ~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * cryptonight-lite-variant1 coin<br>
-~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtle-(TRTL))<br>
+~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtlecoin-(TRTL))<br>
 ~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
 
 * cryptonight-lite-ibpc coin<br>
