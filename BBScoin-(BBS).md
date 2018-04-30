@@ -12,14 +12,17 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [BBScoin Forum](https://forum.bbscoin.xyz/)<br>
 [BBScoin Whitepaper](https://bbscoin.xyz/docs/Whitepaper_v1.0.0.pdf)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2861067.0)<br>
-[BBScoin Discord server](https://discord.gg/SDTJQfK)<br>
-[BBScoin Source code](https://github.com/ombre-projects/ombre)<br>
-[BBScoin Blockchain explorer](https://explorer.ombre.io/)<br>
-[BBScoin Twitter](https://twitter.com/OmbreProject)<br>
-[BBScoin Telegram](https://t.me/joinchat/GS1FBBHCq6u-LdMIUoCjOw)<br>
-[BBScoin Reddit](https://www.reddit.com/r/ombrecoin/)<br>
-[BBScoin Wallet Generator](https://ombrewallet.com/)<br>
-[BBScoin Web Miner](https://ombreminer.com/)<br>
+[BBScoin Source code](https://github.com/bbscoin)<br>
+[BBScoin Blockchain explorer](https://explorer.bbscoin.xyz/)<br>
+[BBScoin Twitter](https://twitter.com/bbscoin_xyz)<br>
+[BBScoin Reddit](https://www.reddit.com/r/BBSCoin/)<br>
+[BBScoin Discord server](https://discord.gg/SDTJQfK) (Multi language)<br>
+[BBScoin Telegram](https://t.me/bbscoin) (Multi language)<br>
+[BBScoin Telegram](https://t.me/bbscoin_korea) (Korean)<br>
+[BBScoin Telegram](https://t.me/bbscoinid) (Indonesian)<br>
+[BBScoin Telegram](https://t.me/bbscoin_ru) (Russian)<br>
+[BBScoin Telegram](https://t.me/bbscoin_ua) (Ukrainian)<br>
+[BBScoin Telegram](https://t.me/bbscoin_cn) (Chinese)<br>
 
 ## BBScoin Wallet
 [GUI-Wallet](https://github.com/ombre-projects/OmbreGUIWallet/releases) (Windows / Linux)<br>
