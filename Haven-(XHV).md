@@ -24,3 +24,9 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Linux CLI (64-bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-cli-linux-x64-2.0.0.zip)<br>
 
 ## Compatible Software Miners
+Null
+Null
+
+## Haven Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XHV)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-XHV)<br>
