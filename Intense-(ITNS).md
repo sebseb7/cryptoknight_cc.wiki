@@ -3,31 +3,32 @@
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
 [Intense Mining Pool](http://cryptoknight.cc/itns/)<br>
-Supply: 21,000,000,000 (21 billion)<br>
-Blocktime: 60 second<br>
+Supply: 999,000,000<br>
+Blocktime: 120 second<br>
 Maturity depth: 60 blocks<br>
 Estimate balance unlocked:<br>
-Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on network)<br>
-[Intense Website](https://www.solace-coin.com/)<br>
-[Intense Charity Funding Website](http://charity.solace-coin.com/)<br>
-[Intense Whitepaper (NULL)](#)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=3297659.0)<br>
-[Intense Discord server](https://discord.gg/83CNz32)<br>
-[Intense Source code](https://github.com/schmeckles22/)<br>
-[Intense Blockchain explorer](http://explorer.solace-coin.com/)<br>
-[Intense Twitter](https://twitter.com/SolaceCoin)<br>
-[Intense Telegram](https://t.me/joinchat/IADkGw_DQDbL6HhnVzGYKg)<br>
+Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
+[Intense Website](https://intensecoin.com/)<br>
+[Intense News](https://intensecoin.com/category/news_post/)<br>
+[Intense Whitepaper](https://intensecoin.com/whitepaper.pdf)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2090765.0)<br>
+[Intense Discord server](https://discord.gg/f3XQgA3)<br>
+[Intense Source code](https://github.com/valiant1x/intensecoin)<br>
+[Intense Blockchain explorer](http://intensecoin.com/explorer/)<br>
+[Intense Twitter](https://twitter.com/intensecoin)<br>
+[Intense Facebook](https://www.facebook.com/intensecoin/)<br>
+[Intense Reddit](https://www.reddit.com/r/IntenseCoin/)<br>
+[Intense Slack](https://intense-coin.herokuapp.com/)<br>
 
 ## Intense Wallet
-[GUI-Wallet](https://github.com/schmeckles22/SolaceCoin-GUI-Wallet/releases/download/v1.1.1/SolaceGUI-v1.1.1.zip) <br>
-[Releases-Wallet](https://github.com/schmeckles22/SolaceCoin/releases) <br>
-[Windows-x64-CLI-Wallet](https://github.com/schmeckles22/SolaceCoin/releases/download/v0.2.1.0/solace-win64-0.2.1.zip) <br>
-[Linux-x64-CLI-Wallet](https://github.com/schmeckles22/SolaceCoin/releases/download/v0.2.1.0/solace-linux-0.2.1.tar.gz) <br>
+[GUI-Wallet](#)<br>
+[GUI-Wallet](#)<br>
+[GUI-Wallet](#)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## Intense Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_SOLACE) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_SOLACE) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_ITNS) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_ITNS) (XMR pair)<br>
