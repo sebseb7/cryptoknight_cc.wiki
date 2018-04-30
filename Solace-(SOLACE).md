@@ -25,3 +25,8 @@ Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on networ
 [Linux-x64-CLI-Wallet](https://github.com/schmeckles22/SolaceCoin/releases/download/v0.2.1.0/solace-linux-0.2.1.tar.gz) <br>
 
 ## Compatible Software Miners
+Null
+Null
+
+## Ombre Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_SOLACE)<br>
