@@ -21,16 +21,17 @@ Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-15% depends on networ
 [Stellite Steem](https://steemit.com/@stellite)<br>
 
 ## Stellite Wallet
-[Windows-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/graft-1.1.2-20180417-win-release.zip)<br>
-[Linux-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/graft-1.1.2-20180417-release.tar.gz)<br>
-[Mobile-Wallet (iOS)](https://itunes.apple.com/us/app/graft-cryptopay-wallet/id1354423228?mt=8)<br>
-[Mobile-Wallet (Android)](https://play.google.com/store/apps/details?id=org.graft.wallet)<br>
+[Windows-Wallet](#)<br>
+[Linux-Wallet](#)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## Stellite Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_GRFT) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_GRFT) (XMR pair)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-GRFT)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XTL) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_XTL) (XMR pair)<br>
+[Crex24](https://crex24.com/exchange/XTL-BTC)<br>
+[PalitanX](https://palitanx.com/exchange/BTC-XTL) (BTC pair)<br>
+[PalitanX](https://palitanx.com/exchange/CIV-XTL) (CIV pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-XTL)<br>
