@@ -24,7 +24,7 @@
 * cryptonight-lite-ibpc coin<br>
 ~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
 
-* cryptonight coin
+* cryptonight coin<br>
 ~ [XAO](#)<br>
 ~ [B2B](#)<br>
 ~ [BTCN](#)<br>
