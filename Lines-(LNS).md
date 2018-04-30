@@ -16,6 +16,7 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-15% depends on networ
 [Lines Twitter](https://twitter.com/linescoin)<br>
 [Lines Discord server](https://discord.gg/u3rCjjW)<br>
 [Lines Telegram](https://t.me/linescoin)<br>
+[Lines Faucet](http://faucet.lines.pw/)<br>
 
 ## Lines Wallet
 [Linux-CLI-Wallet-64bit](https://lines.pw/wallets/lines-2.0.1.tgz)<br>
