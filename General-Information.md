@@ -9,12 +9,12 @@ Cras quis efficitur felis. Integer finibus sem varius, venenatis justo vel, bibe
 
 | Cryptonight | Cryptonight-Heavy |Cryptonight-Variant1 | Cryptonight-Lite-Variant1 | Cryptonight-Lite-IPBC |
 | ----------- | ----------------- | ------------------- | ------------------------- | --------------------- |
-| Alloy (XAO) | Haven (XHV) | Graft (GRFT) | Triton (TRIT) | Interplanetary Broadcast Coin (IPBC) |
-| BBScoin (BBS) | Solace (SOLACE) | Intense (ITNS) | Turtle (TRTL) | |
-| B2B (B2B) | Sumo (SUMO) | Italo (ITA) | | |
-| BitcoinNote (BTCN) | Ombre (OMB) | Lines (LNS) | | |
-| Crep (CREP) | | Stellite (XTL) | | |
-| Dero (DERO) | | | | |
+| Alloy (XAO) | Haven (XHV) | BBScoin (BBS) | Triton (TRIT) | Interplanetary Broadcast Coin (IPBC) |
+|  | Solace (SOLACE) | Graft (GRFT) | Turtle (TRTL) | |
+| B2B (B2B) | Sumo (SUMO) | Intense (ITNS) | | |
+| BitcoinNote (BTCN) | Ombre (OMB) | Italo (ITA) | | |
+| Crep (CREP) | | Lines (LNS) | | |
+| Dero (DERO) | | Stellite (XTL) | | |
 | Dinasty (DCY) | | | | |
 | EDollar (EDL) | | | | |
 | Elya (ELYA) | | | | |
