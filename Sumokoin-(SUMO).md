@@ -33,6 +33,7 @@ Null<br>
 Null<br>
 
 ## Sumo Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_SUMO)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_SUMO) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_SUMO) (XMR pair)<br>
 [Cryptopia](https://www.cryptopia.co.nz/Exchange?market=SUMO_BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-SUMO)<br>
