@@ -15,9 +15,11 @@
 ~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
+~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * cryptonight-lite-variant1 coin<br>
+~ [IRD](https://github.com/sebseb7/cryptoknight_cc/wiki/Iridium-(IRD))<br>
 ~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtlecoin-(TRTL))<br>
 ~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
 
@@ -33,9 +35,7 @@
 ~ [DCY](#)<br>
 ~ [EDL](#)<br>
 ~ [ELYA](#)<br>
-~ [IRD](#)<br>
 ~ [KRB](#)<br>
-~ [MSR](#)<br>
 ~ [NBR](#)<br>
 ~ [QWC](#)<br>
 ~ [TRKC](#)<br>
