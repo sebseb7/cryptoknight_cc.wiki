@@ -4,10 +4,10 @@
 
 **Coin list**
 * cryptonight-heavy coin<br>
-~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))<br>
+~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
 ~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
-~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
+~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))<br>
 
 * cryptonight-variant1 coin<br>
 ~ [BBS](https://github.com/sebseb7/cryptoknight_cc/wiki/BBScoin-(BBS))<br>
