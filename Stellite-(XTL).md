@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Variant1<br>
 [Stellite Mining Pool](http://cryptoknight.cc/stellite/)<br>
 Supply: 21,000,000,000<br>
-Blocktime: 60 second<br>
+Blocktime: 60 seconds<br>
 Maturity depth: 18 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-15% depends on network)<br>
