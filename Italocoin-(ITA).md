@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Variant1<br>
 [Italocoin Mining Pool](http://cryptoknight.cc/italo/)<br>
 Supply: 18,446,744<br>
-Blocktime: 180 second<br>
+Blocktime: 180 seconds<br>
 Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 3 minutes x 60 blocks = 180 minutes (+-15% depends on network)<br>
