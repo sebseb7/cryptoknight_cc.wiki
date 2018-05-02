@@ -7,7 +7,7 @@ Supply: 1,000,000,000<br>
 Blocktime: 120 seconds<br>
 Maturity depth: 10 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-15% depends on network)<br>
+Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on network)<br>
 [Lines Website](https://lines.pw/)<br>
 [Lines Whitepaper](https://lines.pw/lines-whitepaper.pdf)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=3162385.0)<br>
