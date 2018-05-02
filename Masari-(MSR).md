@@ -16,15 +16,13 @@ Since first mined -> 2 minutes x 60 blocks = 18 minutes (+-15% depends on networ
 [Masari Twitter](http://twitter.com/masaricurrency)<br>
 [Masari Facebook](http://facebook.com/masaricurrency)<br>
 [Masari Reddit](https://reddit.com/r/masari)<br>
+[Masari Telegram](https://t.me/masaricurrency)<br>
 [Masari Discord server](https://discord.gg/sMCwMqs)<br>
 
 ## Masari Wallet
 [Linux-CLI-Wallet-64bit](#)<br>
-[Linux-GUI-Wallet-64bit](#)<br>
 [MacOS-CLI-Wallet-64bit](#)<br>
-[MacOS-GUI-Wallet-64bit](#)<br>
 [Windows-CLI-Wallet-64bit](#)<br>
-[Windows-GUI-Wallet-64bit](#)<br>
 
 ## Compatible Software Miners
 Null<br>
