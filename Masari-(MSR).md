@@ -1,1 +1,1 @@
-Masari (MSR)
+![Masari](http://www.ubudcoffeeculture.com/images-backup/Masari.jpg)
