@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Heavy<br>
 [Sumo Mining Pool](http://cryptoknight.cc/sumo/)<br>
 Supply: 88,888,888 coins in 20 years, then 263,000 coins each year for inflation<br>
-Blocktime: 240 second<br>
+Blocktime: 240 seconds<br>
 Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on network)<br>
