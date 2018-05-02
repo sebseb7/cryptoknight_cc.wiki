@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Heavy<br>
 [Solace Mining Pool](http://cryptoknight.cc/solace/)<br>
 Supply: 21,000,000,000 (21 billion)<br>
-Blocktime: 60 second<br>
+Blocktime: 60 seconds<br>
 Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 1 minutes x 60 blocks = 60 minutes (+-15% depends on network)<br>
