@@ -29,9 +29,8 @@ Null<br>
 Null<br>
 
 ## Masari Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_XTL) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_XTL) (XMR pair)<br>
-[Crex24](https://crex24.com/exchange/XTL-BTC)<br>
-[PalitanX](https://palitanx.com/exchange/BTC-XTL) (BTC pair)<br>
-[PalitanX](https://palitanx.com/exchange/CIV-XTL) (CIV pair)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-XTL)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_MSR) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_MSR) (XMR pair)<br>
+[southXchange](https://www.southxchange.com/Market/Book/MSR/BTC)<br>
+[Stocks Ecxhange](https://stocks.exchange/trade/MSR/BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-MSR)<br>
