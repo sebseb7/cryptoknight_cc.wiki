@@ -7,7 +7,7 @@ Supply: 21,000,000,000<br>
 Blocktime: 60 seconds<br>
 Maturity depth: 18 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-15% depends on network)<br>
+Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-20% depends on network)<br>
 [Stellite Website](https://stellite.cash/)<br>
 [Stellite Whitepaper](https://stellite.cash/whitepaper.pdf)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2813261.0)<br>
