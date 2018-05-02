@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Lite-Variant1<br>
 [Triton Mining Pool](http://cryptoknight.cc/triton/)<br>
 Supply: 84,000,000<br>
-Blocktime: 180 second<br>
+Blocktime: 180 seconds<br>
 Maturity depth: 30 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on network)<br>
