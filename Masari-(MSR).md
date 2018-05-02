@@ -3,30 +3,28 @@
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
 [Masari Mining Pool](http://cryptoknight.cc/msr/)<br>
-Supply: 21,000,000,000<br>
-Blocktime: 60 second<br>
-Maturity depth: 18 blocks<br>
+Supply: 18.5 million (with tail emission)<br>
+Blocktime: 120 second<br>
+Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-15% depends on network)<br>
-[Masari Website](https://stellite.cash/)<br>
-[Masari Whitepaper](https://stellite.cash/whitepaper.pdf)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2813261.0)<br>
-[Masari Source code](https://github.com/stellitecoin)<br>
-[Masari Blockchain explorer](https://explorer.stellite.cash/)<br>
-[Masari Twitter](https://twitter.com/stellitecash)<br>
-[Masari Facebook](https://www.facebook.com/stellitecash/)<br>
-[Masari Reddit](https://www.reddit.com/r/stellite/)<br>
-[Masari Discord server](https://discord.gg/qCNaaf8)<br>
-[Masari Telegram](https://t.me/Stellite_EN)<br>
-[Masari Steem](https://steemit.com/@stellite)<br>
+Since first mined -> 2 minutes x 60 blocks = 18 minutes (+-15% depends on network)<br>
+[Masari Website](https://getmasari.org/)<br>
+[Masari Whitepaper (NULL)](#)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2159114.0)<br>
+[Masari Source code](https://github.com/masari-project)<br>
+[Masari Blockchain explorer](https://msrchain.net/)<br>
+[Masari Twitter](http://twitter.com/masaricurrency)<br>
+[Masari Facebook](http://facebook.com/masaricurrency)<br>
+[Masari Reddit](https://reddit.com/r/masari)<br>
+[Masari Discord server](https://discord.gg/sMCwMqs)<br>
 
 ## Masari Wallet
-[Linux-CLI-Wallet-64bit](https://github.com/stellitecoin/Stellite/releases/download/1.2.3.2/linux-x64-1.2.3.2.zip)<br>
-[Linux-GUI-Wallet-64bit](https://github.com/stellitecoin/StelliteGUI/releases/download/v0.0.8-1/Stellite-GUI-linux-x64-V0.0.8-1.tar.gz)<br>
-[MacOS-CLI-Wallet-64bit](https://github.com/stellitecoin/Stellite/releases/download/1.2.3.2/macOS-x64-1.2.3.2.zip)<br>
-[MacOS-GUI-Wallet-64bit](https://github.com/stellitecoin/StelliteGUI/releases/download/v0.0.8-1/StelliteGUI-macOS-v0.0.8-1.zip)<br>
-[Windows-CLI-Wallet-64bit](https://github.com/stellitecoin/Stellite/releases/download/1.2.3.2/Windows-x64-1.2.3.2.zip)<br>
-[Windows-GUI-Wallet-64bit](https://github.com/stellitecoin/StelliteGUI/releases/download/v0.0.8-1/StelliteGUI-win-V0.0.8-1.zip)<br>
+[Linux-CLI-Wallet-64bit](#)<br>
+[Linux-GUI-Wallet-64bit](#)<br>
+[MacOS-CLI-Wallet-64bit](#)<br>
+[MacOS-GUI-Wallet-64bit](#)<br>
+[Windows-CLI-Wallet-64bit](#)<br>
+[Windows-GUI-Wallet-64bit](#)<br>
 
 ## Compatible Software Miners
 Null<br>
