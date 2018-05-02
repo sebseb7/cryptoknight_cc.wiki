@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Variant1<br>
 [Lines Mining Pool](http://cryptoknight.cc/lines/)<br>
 Supply: 1,000,000,000<br>
-Blocktime: 120 second<br>
+Blocktime: 120 seconds<br>
 Maturity depth: 10 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-15% depends on network)<br>
