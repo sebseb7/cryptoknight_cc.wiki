@@ -3,21 +3,21 @@
 [**General Information**](https://github.com/sebseb7/cryptoknight_cc/wiki/General-Information)
 
 **Coin list**
-* cryptonight-heavy coin<br>
+* cryptonight-heavy<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
 ~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
 ~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))<br>
 
-* cryptonight-lite-ibpc coin<br>
+* cryptonight-lite-ibpc<br>
 ~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
 
-* cryptonight-lite-variant1 coin<br>
+* cryptonight-lite-variant1<br>
 ~ [IRD](https://github.com/sebseb7/cryptoknight_cc/wiki/Iridium-(IRD))<br>
 ~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtlecoin-(TRTL))<br>
 ~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
 
-* cryptonight-variant1 coin<br>
+* cryptonight-variant1<br>
 ~ [BBS](https://github.com/sebseb7/cryptoknight_cc/wiki/BBScoin-(BBS))<br>
 ~ [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))<br>
 ~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
@@ -26,7 +26,7 @@
 ~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
-* cryptonight coin<br>
+* cryptonight<br>
 ~ [XAO](#)<br>
 ~ [B2B](#)<br>
 ~ [BTCN](#)<br>
