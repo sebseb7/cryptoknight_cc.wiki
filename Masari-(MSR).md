@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Variant1<br>
 [Masari Mining Pool](http://cryptoknight.cc/msr/)<br>
 Supply: 18.5 million (with tail emission)<br>
-Blocktime: 120 second<br>
+Blocktime: 120 seconds<br>
 Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 60 blocks = 18 minutes (+-15% depends on network)<br>
