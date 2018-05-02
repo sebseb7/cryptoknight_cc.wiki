@@ -18,12 +18,13 @@ Since first mined -> 175 seconds x 20 blocks = 58 minutes (+-15% depends on netw
 [Iridium Reddit](https://www.reddit.com/r/Iridium_IRD/)<br>
 [Iridium Telegram](https://t.me/joinchat/AAAAAFFYZHXzOQkDvsP0gQ) (Announcements)<br>
 [Iridium Telegram](https://t.me/joinchat/GizWw0sK9LW8DAu4hAeWnA) (Public chat)<br>
+[Iridium News](http://ird.cash/category/news/)<br>
 [Iridium Wiki documentation](https://wiki.ird.cash/)<br>
 
 ## Iridium Wallet
-[Linux-CLI-Wallet](#)<br>
-[MacOS-CLI-Wallet](#)<br>
-[Windows-CLI-Wallet](#)<br>
+[Linux-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.linux.AppImage)<br>
+[MacOS-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.MacOs.zip)<br>
+[Windows-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.Windows.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
@@ -32,3 +33,5 @@ Null<br>
 ## Iridium Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_IRD) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_IRD) (XMR pair)<br>
+[Crex24](https://crex24.com/exchange/IRD-BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-IRD)<br>
