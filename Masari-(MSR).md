@@ -31,6 +31,6 @@ Null<br>
 ## Masari Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_MSR) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_MSR) (XMR pair)<br>
-[southXchange](https://www.southxchange.com/Market/Book/MSR/BTC)<br>
+[SouthXchange](https://www.southxchange.com/Market/Book/MSR/BTC)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/MSR/BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-MSR)<br>
