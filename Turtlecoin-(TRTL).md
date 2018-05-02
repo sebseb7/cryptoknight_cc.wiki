@@ -4,7 +4,7 @@
 Mining Algorithm: Cryptonight-Lite-Variant1<br>
 [Turtlecoin Mining Pool](http://cryptoknight.cc/turtle/)<br>
 Supply: 1,000,000,000,000<br>
-Blocktime: 30 second<br>
+Blocktime: 30 seconds<br>
 Maturity depth: 40 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 0.5 minutes x 40 blocks = 20 minutes (+-20% depends on network)<br>
