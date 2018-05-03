@@ -3,6 +3,9 @@
 [**General Information**](https://github.com/sebseb7/cryptoknight_cc/wiki/General-Information)
 
 **Coin list**
+* cryptonight-alloy<br>
+~ [XAO](https://github.com/sebseb7/cryptoknight_cc/wiki/Alloy-(XAO))<br>
+
 * cryptonight-heavy<br>
 ~ [LOK](https://github.com/sebseb7/cryptoknight_cc/wiki/Loki-(LOK))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
