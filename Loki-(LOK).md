@@ -5,7 +5,7 @@ Mining Algorithm: Cryptonight-Heavy<br>
 [Loki Mining Pool](http://cryptoknight.cc/loki/)<br>
 Supply: 150,000,000<br>
 Blocktime: 120 seconds<br>
-Maturity depth: 60 blocks<br>
+Maturity depth: 30 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 30 blocks = 60 minutes (+-15% depends on network)<br>
 [Loki Website](https://loki.network/)<br>
