@@ -1,1 +1,1 @@
-![Bitcoinnote ](http://www.ubudcoffeeculture.com/images-backup/Bitcoinnote .jpg)
+![Bitcoinnote](http://www.ubudcoffeeculture.com/images-backup/Bitcoinnote.jpg)
