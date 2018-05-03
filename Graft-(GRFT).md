@@ -22,6 +22,7 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Graft Steem](https://steemit.com/@graft)<br>
 [Graft LinkedIn](https://www.linkedin.com/company-beta/24791196/)<br>
 [Graft Medium](https://medium.com/@graftnetwork)<br>
+[Graft Market-cap](https://coinmarketcap.com/currencies/graft/)<br>
 
 ## Graft Wallet
 [Windows-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/graft-1.1.2-20180417-win-release.zip)<br>
