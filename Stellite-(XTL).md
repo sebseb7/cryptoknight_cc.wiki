@@ -19,6 +19,7 @@ Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-20% depends on networ
 [Stellite Discord server](https://discord.gg/qCNaaf8)<br>
 [Stellite Telegram](https://t.me/Stellite_EN)<br>
 [Stellite Steem](https://steemit.com/@stellite)<br>
+[Stellite Market-cap](https://coinmarketcap.com/currencies/stellite/)<br>
 
 ## Stellite Wallet
 [Linux-CLI-Wallet-64bit](https://github.com/stellitecoin/Stellite/releases/download/1.2.3.2/linux-x64-1.2.3.2.zip)<br>
