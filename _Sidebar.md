@@ -49,4 +49,4 @@
 4. [SRB-miner](#)
 5. [CCminer-cryptonight](#)
 6. [IPBC-miner](#)
-6. [Alloy-miner](#)
+7. [Alloy-miner](#)
