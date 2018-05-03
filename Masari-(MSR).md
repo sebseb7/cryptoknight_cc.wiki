@@ -18,6 +18,7 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Masari Reddit](https://reddit.com/r/masari)<br>
 [Masari Telegram](https://t.me/masaricurrency)<br>
 [Masari Discord server](https://discord.gg/sMCwMqs)<br>
+[Masari Market-cap](https://coinmarketcap.com/currencies/masari/)<br>
 
 ## Masari Wallet
 [Linux-CLI-Wallet-64bit](https://github.com/masari-project/masari/releases/download/v0.2.0.2/masari-linux-x64-v0.2.0.2.tar.gz)<br>
