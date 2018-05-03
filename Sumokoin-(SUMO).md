@@ -18,6 +18,7 @@ Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on netwo
 [Sumo Twitter](https://twitter.com/sumokoin)<br>
 [Sumo Telegram](https://t.me/joinchat/F8RH2kPmFCnA-igHBKSCAA)<br>
 [Sumo Facebook](https://www.facebook.com/sumokoin)<br>
+[Sumo Market-cap](https://coinmarketcap.com/currencies/sumokoin/)<br>
 
 ## Sumo Wallet
 [Release-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases)<br>
