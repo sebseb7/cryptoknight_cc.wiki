@@ -5,7 +5,7 @@ Mining Algorithm: Cryptonight-Variant1<br>
 [Alloy Mining Pool](http://cryptoknight.cc/alloy/)<br>
 Supply: 84,000,000<br>
 Blocktime: 180 seconds<br>
-Maturity depth: 18 blocks<br>
+Maturity depth: 30 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on network)<br>
 [Alloy Website](https://alloyproject.org/)<br>
