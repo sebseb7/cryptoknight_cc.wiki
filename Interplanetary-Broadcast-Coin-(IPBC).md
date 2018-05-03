@@ -23,10 +23,12 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [IPBC Market-cap](https://coinmarketcap.com/currencies/interplanetary-broadcast-coin/)<br>
 
 ## IPBC Wallet
-[Linux-CLI-Wallet-64bit](#)<br>
-[Linux-CLI-Wallet-64bit](#)<br>
-[Linux-CLI-Wallet-64bit](#)<br>
-[Linux-CLI-Wallet-64bit](#)<br>
+[Releases-Wallet](https://github.com/ipbc-dev/ipbc-wallet/releases)<br>
+[Linux-Wallet-32bit](https://github.com/ipbc-dev/ipbc-wallet/releases/download/1.1.2.0/IPBC-Wallet-linux-x86-v1.1.2.0.zip)<br>
+[Linux-Wallet-64bit](https://github.com/ipbc-dev/ipbc-wallet/releases/download/1.1.2.0/IPBC-Wallet-linux-x64-v1.1.2.0.zip)<br>
+[Mac-Wallet-64bit](https://github.com/ipbc-dev/ipbc-wallet/releases/download/1.1.2.0/IPBC-Wallet-mac-x64-v1.1.2.0.zip)<br>
+[Windows-Wallet-32bit](https://github.com/ipbc-dev/ipbc-wallet/releases/download/1.1.2.0/IPBC-Wallet-win-x86-v1.1.2.0.zip)<br>
+[Windows-Wallet-64bit](https://github.com/ipbc-dev/ipbc-wallet/releases/download/1.1.2.0/IPBC-Wallet-win-x64-v1.1.2.0.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
