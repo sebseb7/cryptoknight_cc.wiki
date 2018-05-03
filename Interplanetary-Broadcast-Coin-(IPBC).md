@@ -19,7 +19,7 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [IPBC Telegram](https://t.me/ipbcenglish)<br>
 [IPBC Press](https://ipbc.io/press/)<br>
 [IPBC Blog](https://ipbc.io/blog/)<br>
-[IPBC Media Streaming](https://bit.tube/)<br>
+[IPBC Streaming media](https://bit.tube/)<br>
 
 ## IPBC Wallet
 [Linux-CLI-Wallet-64bit](#)<br>
