@@ -31,7 +31,6 @@
 ~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * cryptonight<br>
-~ [XAO](#)<br>
 ~ [B2B](#)<br>
 ~ [BTCN](#)<br>
 ~ [CREP](#)<br>
