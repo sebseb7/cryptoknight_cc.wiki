@@ -16,6 +16,7 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Haven Blockchain explorer](https://explorer.havenprotocol.com/)<br>
 [Haven Twitter](https://twitter.com/HavenProtocol)<br>
 [Haven Telegram](https://t.me/joinchat/HiBY_0WaUTuXMYjQEPUkTA)<br>
+[Haven Market-cap](https://coinmarketcap.com/currencies/haven-protocol/)<br>
 
 ## Haven Wallet
 [Windows CLI + GUI (64-bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-gui-windows-2.1.0.zip) <br>
