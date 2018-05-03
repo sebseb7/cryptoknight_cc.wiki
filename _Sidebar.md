@@ -47,5 +47,6 @@
 2. [XMRig](#)
 3. [Cast-XMR](#)
 4. [SRB-miner](#)
-5. [IPBC-miner](#)
-6. [CCminer-cryptonight](#)
+5. [CCminer-cryptonight](#)
+6. [IPBC-miner](#)
+6. [Alloy-miner](#)
