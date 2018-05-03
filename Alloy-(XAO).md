@@ -19,10 +19,9 @@ Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on networ
 [Alloy Telegram](https://alloyproject.org/telegram)<br>
 
 ## Alloy Wallet
-[Linux-CLI-Wallet-64bit](#)<br>
-[Linux-CLI-Wallet-64bit](#)<br>
-[Linux-CLI-Wallet-64bit](#)<br>
-[Linux-CLI-Wallet-64bit](#)<br>
+[Mac-GUI-Wallet-64bit](https://github.com/alloyproject/alloy-gui/releases/download/v3.1/Alloy_GUI-V3.1-Mac.zip)<br>
+[Windows-CLI-Wallet-64bit](https://github.com/alloyproject/alloy/releases/download/v3.1/Alloy_CommandLine-V3.1-Win64.zip)<br>
+[Windows-GUI-Wallet-64bit](https://github.com/alloyproject/alloy-gui/releases/download/v3.1/Alloy_GUI-V3.1-Win64.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
