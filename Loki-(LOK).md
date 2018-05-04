@@ -35,3 +35,4 @@ Null<br>
 ## Loki Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_LOKI) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_LOKI) (XMR pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-LOKI)
