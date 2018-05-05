@@ -42,7 +42,7 @@
 ~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
 ~ [TRKC](#)<br>
-~ [XUN](https://github.com/sebseb7/cryptoknight_cc/wiki/Ultranote-(XUN))<br>
+~ [XUN](https://github.com/sebseb7/cryptoknight_cc/wiki/UltraNote-(XUN))<br>
 
 **Software Miners**
 1. [XMR-stak](#)
