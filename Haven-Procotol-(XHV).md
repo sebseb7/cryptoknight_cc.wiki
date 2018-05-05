@@ -1,4 +1,4 @@
-![Haven-Protocol](http://www.ubudcoffeeculture.com/images-backup/Haven.jpg)
+[![Haven Procotol](http://lone-chamois.com/cryptoknight/Haven.jpg)](https://havenprotocol.com/ "Haven")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
