@@ -2,7 +2,7 @@
 
 ## Short Information
 Mining Algorithm: Cryptonight<br>
-[BitcoinNote Mining Pool](http://cryptoknight.cc/xun/)<br>
+[BitcoinNote Mining Pool](http://cryptoknight.cc/btcn/)<br>
 Supply: 18,446,744<br>
 Blocktime: 120 seconds<br>
 Maturity depth: 10 blocks<br>
