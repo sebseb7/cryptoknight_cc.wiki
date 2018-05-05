@@ -1,4 +1,4 @@
-[![Haven Procotol](http://lone-chamois.com/cryptoknight/Haven.jpg)](https://havenprotocol.com/ "Haven")
+[![Haven Procotol](http://lone-chamois.com/cryptoknight/Haven.jpg)](https://havenprotocol.com/ "Haven Procotol")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
