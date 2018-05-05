@@ -19,10 +19,11 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Haven Market-cap](https://coinmarketcap.com/currencies/haven-protocol/)<br>
 
 ## Haven Wallet
-[Windows CLI + GUI (64-bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-gui-windows-2.1.0.zip) <br>
-[Mac OSX GUI (64bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-gui-mac-osx-2.0.0.zip)<br>
-[Mac OSX CLI (64bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-cli-mac-osx-2.0.0.zip)<br>
-[Linux CLI (64-bit)](https://github.com/havenprotocol/haven/releases/download/2.0.0/haven-cli-linux-x64-2.0.0.zip)<br>
+[Releases-Wallet](https://github.com/havenprotocol/haven/releases/)<br>
+[Lniux-CLI-Wallet-64bit](https://github.com/havenprotocol/haven/releases/download/2.1.0/haven-cli-linux-x64-2.1.0.zip)<br>
+[Mac-GUI-Wallet-64bit](https://github.com/havenprotocol/haven/releases/download/2.1.0/haven-gui-mac-osx-2.1.0.zip)<br>
+[Windows-GUI-Wallet-64bit](https://github.com/havenprotocol/haven/releases/download/2.1.0/haven-gui-windows-2.1.0.zip)<br>
+
 
 ## Compatible Software Miners
 Null<br>
