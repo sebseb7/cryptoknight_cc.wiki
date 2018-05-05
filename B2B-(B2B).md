@@ -2,7 +2,7 @@
 
 ## Short Information
 Mining Algorithm: Cryptonight<br>
-[B2B Mining Pool](http://cryptoknight.cc/xun/)<br>
+[B2B Mining Pool](http://cryptoknight.cc/b2b/)<br>
 Supply: 18,446,744<br>
 Blocktime: 120 seconds<br>
 Maturity depth: 10 blocks<br>
