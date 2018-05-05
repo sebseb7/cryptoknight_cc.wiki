@@ -1,4 +1,4 @@
-![Graft](http://www.ubudcoffeeculture.com/images-backup/Graft.jpg)
+[![Graft](http://lone-chamois.com/cryptoknight/Graft.jpg)](https://www.graft.network/ "Graft")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
