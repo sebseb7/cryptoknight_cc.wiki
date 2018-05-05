@@ -21,6 +21,7 @@ Since first mined -> 4 minutes x 10 blocks = 40 minutes (+-20% depends on networ
 [Karbo Discord server (NULL)](#)<br>
 
 ## Karbo Wallet
+[Releses-Wallet](https://github.com/seredat/karbowanec/releases)<br>
 [Linux-CLI-Wallet-32bit](https://github.com/seredat/karbowanec/releases/download/v.1.4.6/karbo-cli-xenial-1.4.6_linux_i686.zip)<br>
 [Linux-CLI-Wallet-64bit](https://github.com/seredat/karbowanec/releases/download/v.1.4.6/karbo-cli-xenial-1.4.6_linux_x86_64.zip)<br>
 [Linux_DEB-Wallet-32bit](https://github.com/seredat/karbowanecwallet/releases/download/v.1.2.1/Karbo_wallet-1.2.1-xenial-32-bit.deb)<br>
