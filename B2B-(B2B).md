@@ -26,6 +26,7 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [Mac-GUI-Wallet-64bit](https://b2bcoin.xyz/assets/wallets/b2bcoin-wallet-mac.dmg)<br>
 [Windows-CLI-Wallet-64bit](https://b2bcoin.xyz/assets/binaries/b2bcoin-windows-64.zip)<br>
 [Windows-GUI-Wallet-64bit](https://b2bcoin.xyz/assets/wallets/b2bcoin-wallet-windows-64.zip)<br>
+[Online-Wallet](https://wallet.b2bcoin.xyz/) (Web Wallet)<br>
 
 ## Compatible Software Miners
 Null<br>
