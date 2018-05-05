@@ -1,4 +1,4 @@
-![Sumo](http://www.ubudcoffeeculture.com/images-backup/Sumo.jpg)
+[![Sumokoin](http://lone-chamois.com/cryptoknight/Sumo.jpg)](https://www.sumokoin.org/ "Sumo")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
