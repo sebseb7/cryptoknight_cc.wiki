@@ -20,17 +20,13 @@ Since first mined -> 2 minutes x 100 blocks = 200 minutes (+-20% depends on netw
 [BitcoinNote Discord server (NULL)](#)<br>
 
 ## BitcoinNote Wallet
-[Linux-CLI-Wallet-64bit](https://b2bcoin.xyz/assets/binaries/b2bcoin-linux.zip)<br>
-[Linux-GUI-Wallet-64bit](https://b2bcoin.xyz/assets/wallets/b2bcoin-wallet-linux.zip)<br>
-[Mac-CLI-Wallet-64bit](https://b2bcoin.xyz/assets/binaries/b2bcoin-mac.zip)<br>
-[Mac-GUI-Wallet-64bit](https://b2bcoin.xyz/assets/wallets/b2bcoin-wallet-mac.dmg)<br>
-[Windows-CLI-Wallet-64bit](https://b2bcoin.xyz/assets/binaries/b2bcoin-windows-64.zip)<br>
-[Windows-GUI-Wallet-64bit](https://b2bcoin.xyz/assets/wallets/b2bcoin-wallet-windows-64.zip)<br>
+[CLI-Wallet-64bit](#)<br>
+[GUI-Wallet-64bit](#)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## BitcoinNote Exchanges
-[OctaEx](https://octaex.com/trade/index/market/bb_btc)<br>
-[Stocks Ecxhange](https://stocks.exchange/trade/B2B/BTC)<br>
+[Stocks Ecxhange](https://stocks.exchange/trade/BTCN/BTC) (BTC pair)<br>
+[Stocks Ecxhange](https://stocks.exchange/trade/BTCN/ETH) (ETHpair)<br>
