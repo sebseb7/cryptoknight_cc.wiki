@@ -1,4 +1,4 @@
-![Loki](http://www.ubudcoffeeculture.com/images-backup/Loki.jpg)
+[![Loki](http://lone-chamois.com/cryptoknight/Loki.jpg)](https://loki.network/ "Loki")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
