@@ -1,4 +1,4 @@
-![Italo](http://www.ubudcoffeeculture.com/images-backup/Italo.jpg)
+[![Italocoin](http://lone-chamois.com/cryptoknight/Italo.jpg)](https://www.italocoin.com/ "Italocoin")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
