@@ -1,4 +1,4 @@
-![Stellite](http://www.ubudcoffeeculture.com/images-backup/Stellite.jpg)
+[![Stellite](http://lone-chamois.com/cryptoknight/Stellite.jpg)](https://stellite.cash/ "Stellite")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
