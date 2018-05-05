@@ -1,4 +1,4 @@
-[![IPBC](http://www.ubudcoffeeculture.com/images-backup/IPBC.jpg)](https://ipbc.io/ "Interplanetary Broadcast Coin (IPBC)")
+[![IPBC](http://lone-chamois.com/cryptoknight/IPBC.jpg)](https://ipbc.io/ "Interplanetary Broadcast Coin (IPBC)")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Lite-IPBC-variant<br>
