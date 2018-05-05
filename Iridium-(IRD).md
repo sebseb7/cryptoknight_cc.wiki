@@ -1,4 +1,4 @@
-![Iridium](http://www.ubudcoffeeculture.com/images-backup/Iridium.jpg)
+[![Iridium](http://lone-chamois.com/cryptoknight/Iridium.jpg)](http://ird.cash/ "Iridium")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Lite-Variant1<br>
