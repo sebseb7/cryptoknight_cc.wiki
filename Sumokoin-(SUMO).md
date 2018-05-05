@@ -1,4 +1,4 @@
-[![Sumokoin](http://lone-chamois.com/cryptoknight/Sumo.jpg)](https://www.sumokoin.org/ "Sumo")
+[![Sumokoin](http://lone-chamois.com/cryptoknight/Sumo.jpg)](https://www.sumokoin.org/ "Sumokoin")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
