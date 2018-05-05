@@ -1,4 +1,4 @@
-![Masari](http://www.ubudcoffeeculture.com/images-backup/Masari.jpg)
+[![Masari](http://lone-chamois.com/cryptoknight/Masari.jpg)](https://getmasari.org/ "Masari")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
