@@ -1,4 +1,4 @@
-![Triton](http://www.ubudcoffeeculture.com/images-backup/Triton.jpg)
+[![Triton](http://lone-chamois.com/cryptoknight/Triton.jpg)](https://tritonproject.org/ "Triton")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Lite-Variant1<br>
