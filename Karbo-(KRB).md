@@ -38,5 +38,11 @@ Null<br>
 Null<br>
 
 ## Karbo Exchanges
-[OctaEx](https://octaex.com/trade/index/market/bb_btc)<br>
-[Stocks Ecxhange](https://stocks.exchange/trade/B2B/BTC)<br>
+[BTC Trade UA](https://btc-trade.com.ua/stock/krb_uah)<br>
+[Crex24](https://crex24.com/exchange/KRB-BTC)<br>
+[Cryptopia](https://www.cryptopia.co.nz/Exchange?market=KRB_BTC) (BTC pair)<br>
+[Cryptopia](https://www.cryptopia.co.nz/Exchange?market=KRB_LTC) (LTC pair)<br>
+[Livecoin](https://www.livecoin.net/trade/index?currencyPair=KRB%2FBTC) (BTC pair)<br>
+[Livecoin](https://www.livecoin.net/trade/index?currencyPair=KRB%2FUSD) (USD pair)<br>
+[Livecoin](https://www.livecoin.net/trade/index?currencyPair=KRB%2FRUR) (RUR pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-KRB)<br>
