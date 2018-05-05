@@ -1,4 +1,4 @@
-![Ombre](http://www.ubudcoffeeculture.com/images-backup/Ombre.jpg)
+[![Ombre](http://lone-chamois.com/cryptoknight/Ombre.jpg)](https://www.ombre.io/ "Ombre")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
