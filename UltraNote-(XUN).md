@@ -23,17 +23,17 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [UltraNote Discord server](https://discord.gg/Dhkjzz5)<br>
 
 ## UltraNote Wallet
-[Linux-CLI-Wallet-64bit](https://github.com/masari-project/masari/releases/download/v0.2.0.2/masari-linux-x64-v0.2.0.2.tar.gz)<br>
-[MacOS-CLI-Wallet-64bit](https://github.com/masari-project/masari/releases/download/v0.2.0.2/masari-mac-x64-v0.2.0.2.tar.gz)<br>
-[Windows-CLI-Wallet-64bit](https://github.com/masari-project/masari/releases/download/v0.2.0.2/masari-win-x64-v0.2.0.2.zip)<br>
+[CLI-Wallet-64bit](#)<br>
+[GUI-Wallet-64bit](#)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## UltraNote Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_MSR) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_MSR) (XMR pair)<br>
-[SouthXchange](https://www.southxchange.com/Market/Book/MSR/BTC)<br>
-[Stocks Ecxhange](https://stocks.exchange/trade/MSR/BTC)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XUN) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_XUN) (XMR pair)<br>
+[Stocks Ecxhange](https://stocks.exchange/trade/XUN/BTC) (BTC pair)<br>
+[Stocks Ecxhange](https://stocks.exchange/trade/XUN/ETH) (ETH pair)<br>
+[Stocks Ecxhange](https://stocks.exchange/trade/XUN/LTC) (LTC pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-MSR)<br>
