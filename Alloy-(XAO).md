@@ -1,4 +1,4 @@
-![Alloy](http://www.ubudcoffeeculture.com/images-backup/Alloy.jpg)
+[![Alloy](http://lone-chamois.com/cryptoknight/Alloy.jpg)](https://alloyproject.org/ "Alloy")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
