@@ -11,7 +11,7 @@
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
 ~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
-~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-(XHV))<br>
+~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-Procotol-(XHV))<br>
 
 * cryptonight-lite-ibpc<br>
 ~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
