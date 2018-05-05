@@ -1,4 +1,4 @@
-![Intense](http://www.ubudcoffeeculture.com/images-backup/Intense.jpg)
+[![Intense](http://lone-chamois.com/cryptoknight/Intense.jpg)](https://intensecoin.com/ "Intense")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
