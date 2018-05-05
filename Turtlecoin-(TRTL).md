@@ -1,4 +1,4 @@
-![Turtle](http://www.ubudcoffeeculture.com/images-backup/Turtle.jpg)
+[![Turtlecoin](http://lone-chamois.com/cryptoknight/Turtle.jpg)](https://turtlecoin.lol/ "Turtlecoin")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Lite-Variant1<br>
