@@ -1,4 +1,4 @@
-![Solace](http://www.ubudcoffeeculture.com/images-backup/Solace.jpg)
+[![Solace](http://lone-chamois.com/cryptoknight/Solace.jpg)](https://www.solace-coin.com/ "Solace")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
