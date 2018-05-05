@@ -1,1 +1,0 @@
-![Ultranote](http://www.ubudcoffeeculture.com/images-backup/Ultranote.jpg)
