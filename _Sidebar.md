@@ -34,15 +34,15 @@
 ~ [B2B](https://github.com/sebseb7/cryptoknight_cc/wiki/B2B-(B2B))<br>
 ~ [BTCN](https://github.com/sebseb7/cryptoknight_cc/wiki/BitcoinNote-(BTCN))<br>
 ~ [CREP](#)<br>
-~ [DERO](#)<br>
-~ [DCY](#)<br>
-~ [EDL](#)<br>
+~ [DERO](https://github.com/sebseb7/cryptoknight_cc/wiki/Dero-(DERO))<br>
+~ [DCY](https://github.com/sebseb7/cryptoknight_cc/wiki/Dinastycoin-(DCY))<br>
+~ [EDL](https://github.com/sebseb7/cryptoknight_cc/wiki/EDollar-(EDL))<br>
 ~ [ELYA](#)<br>
 ~ [KRB](https://github.com/sebseb7/cryptoknight_cc/wiki/Karbo-(KRB))<br>
-~ [NBR](#)<br>
-~ [QWC](#)<br>
+~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
+~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
 ~ [TRKC](#)<br>
-~ [XUN](#)<br>
+~ [XUN](https://github.com/sebseb7/cryptoknight_cc/wiki/Ultranote-(XUN))<br>
 
 **Software Miners**
 1. [XMR-stak](#)
