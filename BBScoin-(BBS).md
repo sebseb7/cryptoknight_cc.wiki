@@ -1,4 +1,4 @@
-![BBScoin](http://www.ubudcoffeeculture.com/images-backup/BBScoin.jpg)
+[![BBScoin](http://lone-chamois.com/cryptoknight/BBScoin.jpg)](https://bbscoin.xyz/ "BBScoin")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
