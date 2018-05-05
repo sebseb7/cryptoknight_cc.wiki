@@ -1,4 +1,4 @@
-![Lines](http://www.ubudcoffeeculture.com/images-backup/Lines.jpg)
+[![Lines](http://lone-chamois.com/cryptoknight/Lines.jpg)](https://lines.pw/ "Lines")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
