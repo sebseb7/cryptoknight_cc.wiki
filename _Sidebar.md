@@ -28,6 +28,7 @@
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
 ~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
+~ [XMV](https://github.com/sebseb7/cryptoknight_cc/wiki/MoneroV-(XMV))<br>
 ~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * cryptonight<br>
