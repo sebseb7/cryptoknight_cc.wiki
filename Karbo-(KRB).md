@@ -39,6 +39,8 @@ Null<br>
 Null<br>
 
 ## Karbo Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_KRB&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_KRB&ref=620) (XMR pair)<br>
 [BTC Trade UA](https://btc-trade.com.ua/stock/krb_uah)<br>
 [Crex24](https://crex24.com/exchange/KRB-BTC)<br>
 [Cryptopia](https://www.cryptopia.co.nz/Exchange?market=KRB_BTC) (BTC pair)<br>
