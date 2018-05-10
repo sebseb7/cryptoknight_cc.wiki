@@ -34,8 +34,8 @@ Null<br>
 Null<br>
 
 ## Stellite Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_XTL) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_XTL) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XTL&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_XTL&ref=620) (XMR pair)<br>
 [Crex24](https://crex24.com/exchange/XTL-BTC)<br>
 [PalitanX](https://palitanx.com/exchange/BTC-XTL) (BTC pair)<br>
 [PalitanX](https://palitanx.com/exchange/CIV-XTL) (CIV pair)<br>
