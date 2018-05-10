@@ -35,8 +35,8 @@ Null<br>
 Null<br>
 
 ## Graft Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_GRFT) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_GRFT) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_GRFT&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_GRFT&ref=620) (XMR pair)<br>
 [PalitanX](https://palitanx.com/exchange/BTC-GRFT) (BTC pair)<br>
 [PalitanX](https://palitanx.com/exchange/CIV-GRFT) (CIV pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-GRFT)<br>
