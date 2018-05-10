@@ -3,32 +3,30 @@
 ## Short Information
 Mining Algorithm: Cryptonight<br>
 [Qwerty Mining Pool](http://cryptoknight.cc/qwerty/)<br>
-Supply: 336,000,000<br>
-Blocktime: 240 seconds<br>
-Maturity depth: 10 blocks<br>
+Supply: 184,470,000,000<br>
+Blocktime: 120 seconds<br>
+Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 4 minutes x 10 blocks = 40 minutes (+-20% depends on network)<br>
-[Qwerty Website](https://niobiocash.org/en/)<br>
-[Qwerty Whitepaper](https://niobiocash.org/en/home/fgg7jq2k4bp0/public_html/niobiocash.org/en/wp-content/uploadspublic_html//2018/03/WhitePaper-2Fen.pdf)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2912866.0)<br>
-[Qwerty Source code](https://github.com/niobio-cash)<br>
-[Qwerty Blockchain explorer](http://explorer.niobiocash.com/en)<br>
-[Qwerty Twitter](https://twitter.com/niobio_cash)<br>
-[Qwerty Facebook](https://www.facebook.com/niobio.cash)<br>
-[Qwerty Telegram](http://t.me/joinchat/EZ0GFEqxgScBZ-m5bxdrMg) (English)<br>
-[Qwerty Telegram](https://t.me/joinchat/Cd-S-00GSstUTkst4LmQ1Q) (Portuguese)<br>
-[Qwerty Dowbit](https://dowbit.com/niobio-cash-brazilian-national-cryptocurrency/)<br>
-[Qwerty Medium](https://medium.com/decentralizedtv/brazil-increases-bitcoin-investors-by-1-4m-in-2017-niobio-cash-moon-b8915d8dd3c0)<br>
-[Qwerty Discord server](https://discord.gg/VDYmEYV)<br>
+Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
+[Qwerty Website](https://qwertycoin.org/)<br>
+[Qwerty Whitepaper (NULL)](#)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2881418.0)<br>
+[Qwerty Source code](https://github.com/qwertycoin-org)<br>
+[Qwerty Blockchain explorer](http://explorer.qwertycoin.org/)<br>
+[Qwerty Twitter](https://qwertycoin.org/twitter)<br>
+[Qwerty Facebook](https://qwertycoin.org/facebook)<br>
+[Qwerty Telegram](https://qwertycoin.org/telegram)<br>
+[Qwerty RSS](https://qwertycoin.org/rss)<br>
+[Qwerty Reddit](https://qwertycoin.org/reddit)<br>
+[Qwerty Discord server](https://discordapp.com/invite/rUkfnpC)<br>
 
 ## Qwerty Wallet
-[Linux-CLI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.linux.CLI.1-3-0.zip)<br>
-[Linux-GUI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.linux64.GUI.1-3-0.zip)<br>
-[MacOS-CLI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.macos.10-13.CLI.1-3-0.zip)<br>
-[MacOS-GUI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.macos.10-13.GUI.1-3-0.zip)<br>
-[Windows-GUI-Wallet-32bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.win32.GUI.1-3-0.zip)<br>
-[Windows-CLI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.win64.CLI.1-3-0.zip)<br>
-[Windows-GUI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.win64.GUI.1-3-0.zip)<br>
+[Linux-Ubuntu-Wallet](https://qwertycoin.org/get/gui/latest/linux)<br>
+[Windows-Wallet-32bit](https://qwertycoin.org/get/gui/latest/windows32)<br>
+[Windows-Wallet-64bit](https://qwertycoin.org/get/gui/latest/windows64)<br>
+
+**Instructions**: [QWERTYCOIN WALLET MANUAL](https://qwertycoin.org/docs/qwertycoin-wallet-manual/)<br>
+
 
 
 ## Compatible Software Miners
