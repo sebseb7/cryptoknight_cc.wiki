@@ -38,11 +38,11 @@
 ~ [DERO](https://github.com/sebseb7/cryptoknight_cc/wiki/Dero-(DERO))<br>
 ~ [DCY](https://github.com/sebseb7/cryptoknight_cc/wiki/Dinastycoin-(DCY))<br>
 ~ [EDL](https://github.com/sebseb7/cryptoknight_cc/wiki/EDollar-(EDL))<br>
-~ [ELYA](#)<br>
+~ [ELYA](https://github.com/sebseb7/cryptoknight_cc/wiki/Elyacoin-%5BElyatel%5D-(ELYA))<br>
 ~ [KRB](https://github.com/sebseb7/cryptoknight_cc/wiki/Karbo-(KRB))<br>
 ~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
-~ [TRKC](#)<br>
+~ [TRKC](https://github.com/sebseb7/cryptoknight_cc/wiki/Truckcoin-(TRKC))<br>
 ~ [XUN](https://github.com/sebseb7/cryptoknight_cc/wiki/UltraNote-(XUN))<br>
 
 **Software Miners**
