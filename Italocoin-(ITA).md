@@ -34,5 +34,5 @@ Null<br>
 Null<br>
 
 ## Italocoin Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_ITA) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_ITA) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_ITA&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_ITA&ref=620) (XMR pair)<br>
