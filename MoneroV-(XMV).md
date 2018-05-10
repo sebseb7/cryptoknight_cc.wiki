@@ -22,13 +22,14 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [MacOS-GUI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-wallet-gui-osx-0.13.zip)<br>
 [Windows-CLI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-cli-win64-0.13.zip)<br>
 [Windows-GUI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-wallet-gui-win64-0.13.zip)<br>
-**Public RPC Daemon: 5.199.161.136:9538**
 
+**Public RPC Daemon:** 5.199.161.136:9538<br>
+`./monerov-wallet-cli --daemon-address 5.199.161.136:9538`<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## MoneroV Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_XMV) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_XMV) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XMV&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_XMV&ref=620) (XMR pair)<br>
