@@ -31,7 +31,7 @@ Null<br>
 Null<br>
 
 ## Iridium Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_IRD) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_IRD) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_IRD&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_IRD&ref=620) (XMR pair)<br>
 [Crex24](https://crex24.com/exchange/IRD-BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-IRD)<br>
