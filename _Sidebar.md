@@ -34,7 +34,6 @@
 * cryptonight<br>
 ~ [B2B](https://github.com/sebseb7/cryptoknight_cc/wiki/B2B-(B2B))<br>
 ~ [BTCN](https://github.com/sebseb7/cryptoknight_cc/wiki/BitcoinNote-(BTCN))<br>
-~ [CREP](#)<br>
 ~ [DERO](https://github.com/sebseb7/cryptoknight_cc/wiki/Dero-(DERO))<br>
 ~ [EDL](https://github.com/sebseb7/cryptoknight_cc/wiki/EDollar-(EDL))<br>
 ~ [ELYA](https://github.com/sebseb7/cryptoknight_cc/wiki/Elyacoin-%5BElyatel%5D-(ELYA))<br>
