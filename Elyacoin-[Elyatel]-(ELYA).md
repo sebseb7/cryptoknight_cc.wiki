@@ -1,1 +1,1 @@
-[![Elyacoin](http://lone-chamois.com/cryptoknight/Elya.jpg)](http://elya.io/ "Elyacoin")
+[![Elyacoin](http://lone-chamois.com/cryptoknight/Elya.jpg)](http://elya.io/ "Elyacoin-Elyatel")
