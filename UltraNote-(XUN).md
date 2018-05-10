@@ -31,8 +31,8 @@ Null<br>
 Null<br>
 
 ## UltraNote Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_XUN) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_XUN) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XUN&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_XUN&ref=620) (XMR pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/XUN/BTC) (BTC pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/XUN/ETH) (ETH pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/XUN/LTC) (LTC pair)<br>
