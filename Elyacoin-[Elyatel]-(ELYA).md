@@ -20,9 +20,8 @@ Since first mined -> 1 minutes x 10 blocks = 10 minutes (+-25% depends on networ
 [Elya Discord server](https://discord.gg/eN4NjNB)<br>
 
 ## Elya Wallet
-[Linux-Ubuntu-Wallet](https://qwertycoin.org/get/gui/latest/linux)<br>
-[Windows-Wallet-32bit](https://qwertycoin.org/get/gui/latest/windows32)<br>
-[Windows-Wallet-64bit](https://qwertycoin.org/get/gui/latest/windows64)<br>
+[Releases-Wallet](https://github.com/elyacoin/elyacoinwallet/releases/)<br>
+[Windows-Wallet](https://github.com/elyacoin/elyacoinwallet/releases/download/v.1.2.2/Elyacoin.exe)<br>
 
 ## Compatible Software Miners
 Null<br>
