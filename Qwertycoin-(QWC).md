@@ -25,17 +25,14 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Windows-Wallet-32bit](https://qwertycoin.org/get/gui/latest/windows32)<br>
 [Windows-Wallet-64bit](https://qwertycoin.org/get/gui/latest/windows64)<br>
 
-**Instructions**: [QWERTYCOIN WALLET MANUAL](https://qwertycoin.org/docs/qwertycoin-wallet-manual/)<br>
-
-
+**Instructions**: [Qwertycoin wallet manual](https://qwertycoin.org/docs/qwertycoin-wallet-manual/)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## Qwerty Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_NBR&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_NBR&ref=620) (XMR pair)<br>
-[Crex24](https://crex24.com/exchange/NBR-BTC)<br>
-[FXCBit](https://fxcbit.com/)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-NBR)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_QWC&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_QWC&ref=620) (XMR pair)<br>
+[Crex24](https://crex24.com/exchange/QWC-BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-QWC)<br>
