@@ -28,6 +28,6 @@ Null<br>
 Null<br>
 
 ## Alloy Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_XAO) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_XAO) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_XAO&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_XAO&ref=620) (XMR pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-XAO)<br>
