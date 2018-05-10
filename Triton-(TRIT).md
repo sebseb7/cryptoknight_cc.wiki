@@ -27,5 +27,5 @@ Null<br>
 Null<br>
 
 ## Triton Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_TRIT) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_TRIT) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_TRIT&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_TRIT&ref=620) (XMR pair)<br>
