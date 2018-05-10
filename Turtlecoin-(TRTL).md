@@ -28,8 +28,8 @@ Null<br>
 Null<br>
 
 ## Turtlecoin Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_TRTL) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_TRTL) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_TRTL&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_TRTL&ref=620) (XMR pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-TRTL)<br>
 [TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_BTC) (BTC pair)<br>
 [TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_LTC) (LTC pair)<br>
