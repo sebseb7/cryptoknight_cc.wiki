@@ -29,7 +29,7 @@ Null<br>
 Null<br>
 
 ## Ombre Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_OMB) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_OMB) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_OMB&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_OMB&ref=620) (XMR pair)<br>
 [Stocks Exchange](https://stocks.exchange/trade/OMB/BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-OMB)<br>
