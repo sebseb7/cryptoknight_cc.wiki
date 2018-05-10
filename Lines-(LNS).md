@@ -28,5 +28,5 @@ Null<br>
 Null<br>
 
 ## Lines Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_LNS) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_LNS) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_LNS&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_LNS&ref=620) (XMR pair)<br>
