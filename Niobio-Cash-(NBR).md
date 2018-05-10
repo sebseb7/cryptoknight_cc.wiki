@@ -17,7 +17,8 @@ Since first mined -> 4 minutes x 10 blocks = 40 minutes (+-20% depends on networ
 [Niobio Facebook](https://www.facebook.com/niobio.cash)<br>
 [Niobio Telegram](http://t.me/joinchat/EZ0GFEqxgScBZ-m5bxdrMg) (English)<br>
 [Niobio Telegram](https://t.me/joinchat/Cd-S-00GSstUTkst4LmQ1Q) (Portuguese)<br>
-[Niobio Facebook](https://www.facebook.com/niobio.cash)<br>
+[Niobio Dowbit](https://dowbit.com/niobio-cash-brazilian-national-cryptocurrency/)<br>
+[Niobio Medium](https://medium.com/decentralizedtv/brazil-increases-bitcoin-investors-by-1-4m-in-2017-niobio-cash-moon-b8915d8dd3c0)<br>
 [Niobio Discord server](https://discord.gg/VDYmEYV)<br>
 
 ## Niobio Wallet
