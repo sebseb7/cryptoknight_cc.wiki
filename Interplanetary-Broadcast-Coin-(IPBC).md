@@ -35,8 +35,8 @@ Null<br>
 Null<br>
 
 ## IPBC Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_IPBC) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_IPBC) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_IPBC&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_IPBC&ref=620) (XMR pair)<br>
 [Crex24](https://crex24.com/exchange/XTL-IPBC)<br>
 [Livecoin](https://www.livecoin.net/en/trade/index?currencyPair=IPBC%2FBTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-IPBC)<br>
