@@ -1,24 +1,26 @@
-[![Niobio Cash](http://lone-chamois.com/cryptoknight/Niobio.jpg)](https://edollar.cash/ "Niobio Cash")
+[![Niobio Cash](http://lone-chamois.com/cryptoknight/Niobio.jpg)](https://niobiocash.org/en/ "Niobio Cash")
 
 ## Short Information
 Mining Algorithm: Cryptonight<br>
-[EDollar Mining Pool](http://cryptoknight.cc/niobio/)<br>
-Supply: 7,632,819,315<br>
-Blocktime: 120 seconds<br>
-Maturity depth: 60 blocks<br>
+[Niobio Mining Pool](http://cryptoknight.cc/niobio/)<br>
+Supply: 336,000,000<br>
+Blocktime: 240 seconds<br>
+Maturity depth: 10 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
-[EDollar Website](https://edollar.cash/)<br>
-[EDollar Whitepaper (NULL)](#)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2643196.0)<br>
-[EDollar Source code](https://github.com/edollar-project)<br>
-[EDollar Blockchain explorer](https://explorer.edollar.cash)<br>
-[EDollar Twitter](https://twitter.com/EdollarCash)<br>
-[EDollar Facebook](https://www.facebook.com/edollar.cash)<br>
-[EDollar Telegram](https://t.me/joinchat/Fivc5kBsSOHzlxSPG8I9dA)<br>
-[EDollar Discord server](https://discord.gg/a7NXnmH)<br>
+Since first mined -> 4 minutes x 10 blocks = 40 minutes (+-20% depends on network)<br>
+[Niobio Website](https://niobiocash.org/en/)<br>
+[Niobio Whitepaper](https://niobiocash.org/en/home/fgg7jq2k4bp0/public_html/niobiocash.org/en/wp-content/uploadspublic_html//2018/03/WhitePaper-2Fen.pdf)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2912866.0)<br>
+[Niobio Source code](https://github.com/niobio-cash)<br>
+[Niobio Blockchain explorer](http://explorer.niobiocash.com/en)<br>
+[Niobio Twitter](https://twitter.com/niobio_cash)<br>
+[Niobio Facebook](https://www.facebook.com/niobio.cash)<br>
+[Niobio Telegram](http://t.me/joinchat/EZ0GFEqxgScBZ-m5bxdrMg) (English)<br>
+[Niobio Telegram](https://t.me/joinchat/Cd-S-00GSstUTkst4LmQ1Q) (Portuguese)<br>
+[Niobio Facebook](https://www.facebook.com/niobio.cash)<br>
+[Niobio Discord server](https://discord.gg/VDYmEYV)<br>
 
-## EDollar Wallet
+## Niobio Wallet
 [Linux-CLI-Wallet-64bit](https://edollar.cash/download/edollar-linux64.zip)<br>
 [Windows-CLI-Wallet-32bit](https://edollar.cash/download/edollar-win32.zip)<br>
 [Windows-CLI-Wallet-64bit](https://edollar.cash/download/edollar-win64.zip)<br>
@@ -28,6 +30,6 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 Null<br>
 Null<br>
 
-## EDollar Exchanges
+## Niobio Exchanges
 [Graviex](https://graviex.net/markets/edlbtc)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/EDL/BTC)<br>
