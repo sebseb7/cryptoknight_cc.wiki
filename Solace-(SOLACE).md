@@ -29,7 +29,7 @@ Null<br>
 Null<br>
 
 ## Solace Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_SOLACE) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_SOLACE) (XMR pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_SOLACE&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_SOLACE&ref=620) (XMR pair)<br>
 [PalitanX](https://palitanx.com/exchange/BTC-SOLACE) (BTC pair)<br>
 [PalitanX](https://palitanx.com/exchange/CIV-SOLACE) (CIV pair)<br>
