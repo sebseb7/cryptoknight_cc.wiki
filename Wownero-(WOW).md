@@ -1,6 +1,6 @@
 [![Wownero](http://lone-chamois.com/cryptoknight/Wownero.jpg)](http://wownero.org/ "Wownero")
 
--NO INFORMATION SO FAR-
+# -NO INFORMATION SO FAR-
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
