@@ -1,5 +1,7 @@
 [![MoneroV](http://lone-chamois.com/cryptoknight/MoneroV.jpg)](https://monerov.org/ "MoneroV")
 
+-NO INFORMATION SO FAR-
+
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
 [MoneroV Mining Pool](http://cryptoknight.cc/monerov/)<br>
