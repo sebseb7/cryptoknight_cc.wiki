@@ -26,9 +26,6 @@ Null<br>
 Null<br>
 
 ## Aeon Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_TRTL&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_TRTL&ref=620) (XMR pair)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-TRTL)<br>
-[TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_BTC) (BTC pair)<br>
-[TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_LTC) (LTC pair)<br>
-[TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_DOGE) (DOGE pair)<br>
+[Bittrex](https://bittrex.com/Market/Index?MarketName=BTC-AEON)<br>
+[HitBTC](https://hitbtc.com/exchange/AEON-to-BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-AEON)<br>
