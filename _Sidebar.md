@@ -7,6 +7,7 @@
 ~ [XAO](https://github.com/sebseb7/cryptoknight_cc/wiki/Alloy-(XAO))<br>
 
 * cryptonight-heavy<br>
+~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [LOK](https://github.com/sebseb7/cryptoknight_cc/wiki/Loki-(LOK))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
@@ -24,7 +25,6 @@
 ~ [BBS](https://github.com/sebseb7/cryptoknight_cc/wiki/BBScoin-(BBS))<br>
 ~ [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))<br>
 ~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
-~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
 ~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [XMV](https://github.com/sebseb7/cryptoknight_cc/wiki/MoneroV-(XMV))<br>
