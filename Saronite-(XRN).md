@@ -2,7 +2,7 @@
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
-[Italocoin Mining Pool](http://cryptoknight.cc/saronite/)<br>
+[Saronite Mining Pool](http://cryptoknight.cc/saronite/)<br>
 Supply: 18,446,744<br>
 Blocktime: 180 seconds<br>
 Maturity depth: 60 blocks<br>
