@@ -1,7 +1,7 @@
 [![Sumokoin](http://lone-chamois.com/cryptoknight/Sumo.jpg)](https://www.sumokoin.org/ "Sumokoin")
 
 ## Short Information
-Mining Algorithm: Cryptonight-Heavy<br>
+Mining Algorithm: Cryptonight<br>
 [Sumo Mining Pool](http://cryptoknight.cc/sumo/)<br>
 Supply: 88,888,888 coins in 20 years, then 263,000 coins each year for inflation<br>
 Blocktime: 240 seconds<br>
