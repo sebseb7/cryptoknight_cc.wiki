@@ -6,6 +6,9 @@
 * cryptonight-alloy<br>
 ~ [XAO](https://github.com/sebseb7/cryptoknight_cc/wiki/Alloy-(XAO))<br>
 
+* cryptonight-arto<br>
+~ [XAO](https://github.com/sebseb7/cryptoknight_cc/wiki/Alloy-(XAO))<br>
+
 * cryptonight-heavy<br>
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [LOK](https://github.com/sebseb7/cryptoknight_cc/wiki/Loki-(LOK))<br>
