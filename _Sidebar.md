@@ -55,5 +55,7 @@
 3. [Cast-XMR](#)
 4. [SRB-miner](#)
 5. [CCminer-cryptonight](#)
-6. [IPBC-miner](#)
+6. [BitTube-miner](#)
 7. [Alloy-miner](#)
+8. [Arto-miner](#)
+9. [Stellite-miner](#)
