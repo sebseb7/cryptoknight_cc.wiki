@@ -34,5 +34,6 @@ Null<br>
 
 ## BBScoin Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_BBS&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_BBS&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_BBS&ref=620) (XMR pair)<br>
 [Crex24](https://crex24.com/exchange/BBS-BTC)<br>
