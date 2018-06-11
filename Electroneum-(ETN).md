@@ -23,15 +23,17 @@ Since first mined -> 2 minutes x 18 blocks = 36 minutes (+-20% depends on networ
 
 
 ## Electroneum Wallet
-[Releases-Binary](https://github.com/bbscoin/bbscoin/releases)<br>
-[Releases-Wallet](https://github.com/bbscoin/bbscoin-wallet/releases)<br>
+[Releases-Wallet](https://github.com/electroneum/electroneum/releases)<br>
+[Linux-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.0.0.0/electroneum-linux-x64-v2.0.0.0.tar.bz2)<br>
+[Mac-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.0.0.0/electroneum-macOS-x64-v2.0.0.0.tar.bz2)<br>
+[Windows-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.0.0.0/electroneum-win-x64-v2.0.0.0.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## Electroneum Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_BBS&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_BBS&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_BBS&ref=620) (XMR pair)<br>
-[Crex24](https://crex24.com/exchange/BBS-BTC)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_ETN&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_ETN&ref=620) (LTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_ETN&ref=620) (XMR pair)<br>
+[TradeOgre](https://crex24.com/exchange/BBS-BTC)<br>
