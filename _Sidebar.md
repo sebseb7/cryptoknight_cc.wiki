@@ -38,6 +38,7 @@
 ~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
 ~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
+~ [WOW](https://github.com/sebseb7/cryptoknight_cc/wiki/Wownero-(WOW))<br>
 ~ [XMV](https://github.com/sebseb7/cryptoknight_cc/wiki/MoneroV-(XMV))<br>
 
 * cryptonight<br>
