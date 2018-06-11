@@ -1,7 +1,7 @@
 [![Niobio Cash](http://lone-chamois.com/cryptoknight/Niobio.jpg)](https://niobiocash.org/en/ "Niobio Cash")
 
 ## Short Information
-Mining Algorithm: Cryptonight<br>
+Mining Algorithm: Cryptonight-Heavy<br>
 [Niobio Mining Pool](http://cryptoknight.cc/niobio/)<br>
 Supply: 336,000,000<br>
 Blocktime: 240 seconds<br>
