@@ -9,7 +9,6 @@ Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 3 minutes x 60 blocks = 180 minutes (+-15% depends on network)<br>
 [Italocoin Website](https://www.italocoin.com/)<br>
-[Italocoin Whitepaper (NULL)](#)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=3122277.0)<br>
 [Italocoin Discord server](https://discord.gg/GMnuCdK)<br>
 [Italocoin Source code](https://github.com/italocoin-project)<br>
