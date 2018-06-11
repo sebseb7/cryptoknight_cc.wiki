@@ -1,7 +1,7 @@
 [![Italocoin](http://lone-chamois.com/cryptoknight/Italo.jpg)](https://www.italocoin.com/ "Italocoin")
 
 ## Short Information
-Mining Algorithm: Cryptonight-Variant1<br>
+Mining Algorithm: Cryptonight-Heavy<br>
 [Italocoin Mining Pool](http://cryptoknight.cc/italo/)<br>
 Supply: 18,446,744<br>
 Blocktime: 180 seconds<br>
