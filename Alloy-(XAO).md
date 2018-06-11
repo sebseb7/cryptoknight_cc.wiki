@@ -1,7 +1,7 @@
 [![Alloy](http://lone-chamois.com/cryptoknight/Alloy.jpg)](https://alloyproject.org/ "Alloy")
 
 ## Short Information
-Mining Algorithm: Cryptonight-Variant1<br>
+Mining Algorithm: Cryptonight-Alloy<br>
 [Alloy Mining Pool](http://cryptoknight.cc/alloy/)<br>
 Supply: 84,000,000<br>
 Blocktime: 180 seconds<br>
