@@ -1,4 +1,4 @@
-[![Italocoin](http://lone-chamois.com/cryptoknight/Italo.jpg)](https://www.italocoin.com/ "Italocoin")
+[![Italocoin](http://lone-chamois.com/cryptoknight/Italocoin.jpg)](https://www.italocoin.com/ "Italocoin")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
