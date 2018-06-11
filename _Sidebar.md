@@ -10,7 +10,6 @@
 ~ [LOK](https://github.com/sebseb7/cryptoknight_cc/wiki/Loki-(LOK))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
-~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
 ~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-Procotol-(XHV))<br>
 
 * cryptonight-lite-ibpc<br>
@@ -40,6 +39,7 @@
 ~ [KRB](https://github.com/sebseb7/cryptoknight_cc/wiki/Karbo-(KRB))<br>
 ~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
+~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
 ~ [TRKC](https://github.com/sebseb7/cryptoknight_cc/wiki/Truckcoin-(TRKC))<br>
 ~ [XUN](https://github.com/sebseb7/cryptoknight_cc/wiki/UltraNote-(XUN))<br>
 
