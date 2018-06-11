@@ -1,4 +1,4 @@
-[![Electroneum](http://lone-chamois.com/cryptoknight/BBScoin.jpg)](https://electroneum.com/ "Electroneum")
+[![Electroneum](http://lone-chamois.com/cryptoknight/Electroneum.jpg)](https://electroneum.com/ "Electroneum")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
