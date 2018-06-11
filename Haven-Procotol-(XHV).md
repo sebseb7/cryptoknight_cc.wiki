@@ -30,6 +30,7 @@ Null<br>
 
 ## Haven Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_XHV&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_XHV&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_XHV&ref=620) (XMR pair)<br>
 [PalitanX](https://palitanx.com/exchange/BTC-XHV) (BTC pair)<br>
 [PalitanX](https://palitanx.com/exchange/CIV-XHV) (CIV pair)<br>
