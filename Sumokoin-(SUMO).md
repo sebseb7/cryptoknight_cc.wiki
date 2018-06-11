@@ -37,4 +37,6 @@ Null<br>
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_SUMO&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_SUMO&ref=620) (XMR pair)<br>
 [Cryptopia](https://www.cryptopia.co.nz/Exchange?market=SUMO_BTC)<br>
+[LiveCoin](https://www.livecoin.net/en/trade/index?currencyPair=SUMO%2FBTC) (BTC pair)<br>
+[LiveCoin](https://www.livecoin.net/en/trade/index?currencyPair=SUMO%2FETH) (ETH pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-SUMO)<br>
