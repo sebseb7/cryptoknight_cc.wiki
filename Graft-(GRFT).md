@@ -25,8 +25,10 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Graft Market-cap](https://coinmarketcap.com/currencies/graft/)<br>
 
 ## Graft Wallet
-[Windows-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/graft-1.1.2-20180417-win-release.zip)<br>
-[Linux-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/graft-1.1.2-20180417-release.tar.gz)<br>
+[Releases-Wallet](https://www.graft.network/graft-applications/)<br>
+[Linux-Wallet](https://github.com/graft-project/GraftNetwork/archive/master.zip)<br>
+[Mac-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/GraftWallet.dmg)<br>
+[Windows-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/GraftWallet.exe)<br>
 [Mobile-Wallet (iOS)](https://itunes.apple.com/us/app/graft-cryptopay-wallet/id1354423228?mt=8)<br>
 [Mobile-Wallet (Android)](https://play.google.com/store/apps/details?id=org.graft.wallet)<br>
 
