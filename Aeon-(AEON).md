@@ -1,0 +1,36 @@
+[![Aeon](http://lone-chamois.com/cryptoknight/Aeon.jpg)](https://turtlecoin.lol/ "Aeon")
+
+## Short Information
+Mining Algorithm: Cryptonight-Lite-Variant1<br>
+[Turtlecoin Mining Pool](http://cryptoknight.cc/turtle/)<br>
+Supply: 1,000,000,000,000<br>
+Blocktime: 30 seconds<br>
+Maturity depth: 40 blocks<br>
+Estimate balance get unlocked:<br>
+Since first mined -> 0.5 minutes x 40 blocks = 20 minutes (+-20% depends on network)<br>
+[Turtlecoin Website](https://turtlecoin.lol/)<br>
+[Turtlecoin Whitepaper (NULL)](#)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2872287.0)<br>
+[Turtlecoin Source code](https://github.com/turtlecoin)<br>
+[Turtlecoin Blockchain explorer](http://blocks.turtle.link/)<br>
+[Turtlecoin Discord server](https://discordapp.com/invite/NZ7QYJA)<br>
+[Turtlecoin Twitter](https://twitter.com/_turtlecoin)<br>
+[Turtlecoin Reddit](https://www.reddit.com/r/TRTL/)<br>
+[Turtlecoin Medium](https://medium.com/@turtlecoin)<br>
+
+## Turtlecoin Wallet
+[Linux-GUI-Wallet](https://github.com/turtlecoin/turtle-wallet-go/releases/download/0.20/TurtleCoin-Nest-0.20-Linux.tar.gz)<br>
+[MacOS-GUI-Wallet](https://github.com/turtlecoin/turtle-wallet-go/releases/download/0.20/TurtleCoin-Nest-0.20-Mac.zip)<br>
+[Windows-GUI-Wallet](https://github.com/turtlecoin/turtle-wallet-go/releases/download/0.20/TurtleCoin-Nest-0.20-Windows.zip)<br>
+
+## Compatible Software Miners
+Null<br>
+Null<br>
+
+## Turtlecoin Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_TRTL&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_TRTL&ref=620) (XMR pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-TRTL)<br>
+[TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_BTC) (BTC pair)<br>
+[TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_LTC) (LTC pair)<br>
+[TradeSatoshi](https://tradesatoshi.com/Exchange/?market=TRTL_DOGE) (DOGE pair)<br>
