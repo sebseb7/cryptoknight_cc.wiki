@@ -38,6 +38,8 @@ Null<br>
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_TUBE&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_TUBE&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_TUBE&ref=620) (XMR pair)<br>
+[Bittrex](https://bittrex.com/Market/Index?MarketName=BTC-TUBE)<br>
 [Crex24](https://crex24.com/exchange/TUBE-BTC)<br>
 [Livecoin](https://www.livecoin.net/en/trade/index?currencyPair=TUBE%2FBTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-TUBE)<br>
+[Upbit](https://upbit.com/exchange?code=CRIX.UPBIT.BTC-TUBE)<br>
