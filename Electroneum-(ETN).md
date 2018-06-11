@@ -2,7 +2,7 @@
 
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
-[Electroneum Mining Pool](http://cryptoknight.cc/bbs/)<br>
+[Electroneum Mining Pool](http://cryptoknight.cc/etn/)<br>
 Supply: 184,470,000,000<br>
 Blocktime: 120 seconds<br>
 Maturity depth: 60 blocks<br>
