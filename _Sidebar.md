@@ -15,7 +15,7 @@
 ~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-Procotol-(XHV))<br>
 ~ [XRN](https://github.com/sebseb7/cryptoknight_cc/wiki/Saronite-(XRN))<br>
 
-* cryptonight-lite-ibpc<br>
+* cryptonight-lite-bittube<br>
 ~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
 
 * cryptonight-lite-variant1<br>
