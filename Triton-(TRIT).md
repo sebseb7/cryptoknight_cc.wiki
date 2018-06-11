@@ -18,9 +18,7 @@ Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on networ
 [Triton Reddit](https://www.reddit.com/r/TritonCurrency/)<br>
 
 ## Triton Wallet
-[Linux-CLI-Wallet](#)<br>
-[MacOS-CLI-Wallet](#)<br>
-[Windows-CLI-Wallet](#)<br>
+[Releases-Wallet](https://github.com/Triton-io/triton-wallet/releases)<br>
 
 ## Compatible Software Miners
 Null<br>
