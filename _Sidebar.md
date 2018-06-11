@@ -9,6 +9,7 @@
 * cryptonight-heavy<br>
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [LOK](https://github.com/sebseb7/cryptoknight_cc/wiki/Loki-(LOK))<br>
+~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
 ~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-Procotol-(XHV))<br>
@@ -38,7 +39,6 @@
 ~ [EDL](https://github.com/sebseb7/cryptoknight_cc/wiki/EDollar-(EDL))<br>
 ~ [ELYA](https://github.com/sebseb7/cryptoknight_cc/wiki/Elyacoin-%5BElyatel%5D-(ELYA))<br>
 ~ [KRB](https://github.com/sebseb7/cryptoknight_cc/wiki/Karbo-(KRB))<br>
-~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
 ~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
 ~ [TRKC](https://github.com/sebseb7/cryptoknight_cc/wiki/Truckcoin-(TRKC))<br>
