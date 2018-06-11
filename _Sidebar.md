@@ -22,6 +22,7 @@
 ~ [TUBE](https://github.com/sebseb7/cryptoknight_cc/wiki/BitTube-(TUBE))<br>
 
 * cryptonight-lite-variant1<br>
+~ [AEON](https://github.com/sebseb7/cryptoknight_cc/wiki/Aeon-(AEON))<br>
 ~ [IRD](https://github.com/sebseb7/cryptoknight_cc/wiki/Iridium-(IRD))<br>
 ~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtlecoin-(TRTL))<br>
 ~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
