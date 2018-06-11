@@ -12,7 +12,7 @@ Since first mined -> 1 minute x 60 blocks = 60 minutes (+-20% depends on network
 [Saronite Whitepaper](#)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=4004235)<br>
 [Saronite Discord server](https://discord.gg/EpxZbRE)<br>
-[Saronite Source code](https://github.com/italocoin-project)<br>
+[Saronite Source code](https://github.com/Saronite/)<br>
 [Saronite Blockchain explorer](http://explorer.saronite.io/)<br>
 [Saronite Twitter](https://twitter.com/SaroniteNetwork)<br>
 [Saronite Telegram](https://t.me/saroniteofficial) (Announcements)<br>
