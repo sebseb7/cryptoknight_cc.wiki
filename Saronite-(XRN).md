@@ -20,11 +20,8 @@ Since first mined -> 1 minute x 60 blocks = 60 minutes (+-20% depends on network
 [Saronite Blog](https://saronite.io/category/updates/)<br>
 
 ## Saronite Wallet
-[Windows-CLI-Wallet-32bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.1.0/italocoin-WIN-x32-v0.12.1.0.zip)<br>
-[Windows-CLI-Wallet-64bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.1.0/italocoin-WIN-x64-v0.12.1.0.zip)<br>
-[Windows-GUI-Wallet-32bit](https://github.com/italocoin-project/italocoin-core/releases/download/v0.12.1.0/italocoin-gui-win-x32-v0.12.1.0.zip)<br>
-[Windows-GUI-Wallet-64bit](https://github.com/italocoin-project/italocoin-core/releases/download/v0.12.1.0/italocoin-gui-win-x64-v0.12.1.0.zip)<br>
-[Linux-CLI-Wallet-32bit-64bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.1.0/italocoin-linux-x86_64-v0.12.1.0.zip)<br>
+[Releases-CLI-Wallet](#)<br>
+
 
 ## Compatible Software Miners
 Null<br>
