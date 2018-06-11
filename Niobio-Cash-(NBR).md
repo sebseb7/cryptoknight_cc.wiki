@@ -22,13 +22,12 @@ Since first mined -> 4 minutes x 10 blocks = 40 minutes (+-20% depends on networ
 [Niobio Discord server](https://discord.gg/VDYmEYV)<br>
 
 ## Niobio Wallet
-[Linux-CLI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.linux.CLI.1-3-0.zip)<br>
-[Linux-GUI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.linux64.GUI.1-3-0.zip)<br>
-[MacOS-CLI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.macos.10-13.CLI.1-3-0.zip)<br>
-[MacOS-GUI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.macos.10-13.GUI.1-3-0.zip)<br>
-[Windows-GUI-Wallet-32bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.win32.GUI.1-3-0.zip)<br>
-[Windows-CLI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.win64.CLI.1-3-0.zip)<br>
-[Windows-GUI-Wallet-64bit](https://github.com/niobio-cash/Downloads/releases/download/1.3.0/niobio-cash.win64.GUI.1-3-0.zip)<br>
+[Releases-CLI-Wallet](https://github.com/niobio-cash/niobio-node-daemon/releases)<br>
+[Releases-GUI-Wallet](https://github.com/niobio-cash/niobio-wallet/releases)<br>
+[Linux-GUI-Wallet-64bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.linux64.GUI.1-3-3.zip)<br>
+[Mac-GUI-Wallet-64bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.macos.10-13.GUI.1-3-3.dmg)<br>
+[Windows-GUI-Wallet-32bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.win32.GUI.1-3-3.zip)<br>
+[Windows-GUI-Wallet-64bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.win64.GUI.1-3-3.zip)<br>
 
 
 ## Compatible Software Miners
