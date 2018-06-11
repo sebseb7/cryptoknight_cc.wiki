@@ -1,7 +1,7 @@
 [![BitTube](http://lone-chamois.com/cryptoknight/IPBC.jpg)](https://bit.tube/ "BitTube")
 
 ## Short Information
-Mining Algorithm: Cryptonight-Lite-IPBC-variant<br>
+Mining Algorithm: Cryptonight-Lite-BitTube-variant<br>
 [BitTube Mining Pool](http://cryptoknight.cc/ipbc/)<br>
 Supply: 1,000,000,000<br>
 Blocktime: 120 seconds<br>
