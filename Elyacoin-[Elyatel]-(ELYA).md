@@ -1,7 +1,7 @@
 [![Elyacoin](http://lone-chamois.com/cryptoknight/Elya.jpg)](http://elya.io/ "Elyacoin-Elyatel")
 
 ## Short Information
-Mining Algorithm: Cryptonight<br>
+Mining Algorithm: Cryptonight-Variant1<br>
 [Elya Mining Pool](http://cryptoknight.cc/elya/)<br>
 Supply: 1,000,000,000 (+ tail emission ~1% yearly)<br>
 Blocktime: 60 seconds<br>
