@@ -30,5 +30,6 @@ Null<br>
 
 ## Elya Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_ELYA&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_ELYA&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_ELYA&ref=620) (XMR pair)<br>
 [Stocks Exchange](https://stocks.exchange/trade/ELYA/BTC)<br>
