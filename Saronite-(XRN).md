@@ -14,10 +14,10 @@ Since first mined -> 1 minute x 60 blocks = 60 minutes (+-20% depends on network
 [Saronite Discord server](https://discord.gg/EpxZbRE)<br>
 [Saronite Source code](https://github.com/italocoin-project)<br>
 [Saronite Blockchain explorer](http://explorer.saronite.io/)<br>
-[Saronite Twitter](https://twitter.com/italocoin)<br>
-[Saronite Telegram](https://t.me/joinchat/GnlFYxKikj2wnGPxzczVgw)<br>
-[Saronite Reddit](https://www.reddit.com/r/ITALOCOIN/)<br>
-[Saronite Blog](https://www.italocoin.com/blog/all)<br>
+[Saronite Twitter](https://twitter.com/SaroniteNetwork)<br>
+[Saronite Telegram](https://t.me/saroniteofficial) (Announcements)<br>
+[Saronite Telegram](https://t.me/joinchat/HxNMMA8wrHzGpInxq0FwIQ) (Community chat)<br>
+[Saronite Blog](https://saronite.io/category/updates/)<br>
 
 ## Saronite Wallet
 [Windows-CLI-Wallet-32bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.1.0/italocoin-WIN-x32-v0.12.1.0.zip)<br>
