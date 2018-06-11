@@ -19,9 +19,12 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [Lines Faucet](http://faucet.lines.pw/)<br>
 
 ## Lines Wallet
-[Linux-CLI-Wallet-64bit](https://lines.pw/wallets/lines-2.0.1.tgz)<br>
-[MacOS-CLI-Wallet-64bit](https://lines.pw/wallets/lines-osx-2.0.1.zip)<br>
-[Windows-CLI-Wallet-64bit](https://lines.pw/wallets/lines-win64-2.0.1.zip)<br>
+[Linux-GUI-Wallet-64bit](https://lines.pw/wallets/lines-gui_0.3.2.deb)<br>
+[MacOS-GUI-Wallet-64bit](https://lines.pw/wallets/lines-gui-mac.0.3.2.app.zip)<br>
+[Windows-GUI-Wallet-64bit](https://lines.pw/wallets/lines-gui-win64.0.3.2.zip)<br>
+[Linux-CLI-Wallet-64bit](https://lines.pw/wallets/lines-3.2.0.tar.gz)<br>
+[MacOS-CLI-Wallet-64bit](https://lines.pw/wallets/lines-cli-mac-3.2.0.zip)<br>
+[Windows-CLI-Wallet-64bit](https://lines.pw/wallets/lines-cli-win64-3.2.0.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
@@ -29,4 +32,6 @@ Null<br>
 
 ## Lines Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_LNS&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_LNS&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_LNS&ref=620) (XMR pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-LNS)<br>
