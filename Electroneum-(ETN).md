@@ -37,4 +37,5 @@ Null<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_ETN&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_ETN&ref=620) (XMR pair)<br>
 [Cryptopia](https://www.cryptopia.co.nz/Exchange?market=ETN_BTC)<br>
+[KuCoin](https://www.kucoin.com/#/trade.pro/ETN-BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-ETN)<br>
