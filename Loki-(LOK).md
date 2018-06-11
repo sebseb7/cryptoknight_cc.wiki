@@ -25,7 +25,8 @@ Since first mined -> 2 minutes x 30 blocks = 60 minutes (+-15% depends on networ
 [Loki-CLI-Wallet-Windows_64bit](https://github.com/loki-project/loki/releases/download/0.1.0/lokid-win64-v0.1.0.zip)<br>
 
 [Loki-GUI-Wallet-Releases](https://github.com/loki-project/loki-gui/releases)<br>
-[Loki-GUI-Wallet-Ubuntu_64bit](https://github.com/loki-project/loki-gui/releases/download/0.1.0/loki-gui-ubuntu64-v0.1.0.zip)<br>
+[Loki-GUI-Wallet-Linux_64bit](https://github.com/loki-project/loki-gui/releases/download/0.1.0/loki-gui-ubuntu64-v0.1.0.zip)<br>
+[Loki-GUI-Wallet-Mac_64bit](https://github.com/loki-project/loki-gui/releases/download/0.1.0/loki-gui-mac64-v0.1.0.zip)<br>
 [Loki-GUI-Wallet-Windows_64bit](https://github.com/loki-project/loki-gui/releases/download/0.1.0/loki-gui-win64-v0.1.0.zip)<br>
 
 ## Compatible Software Miners
