@@ -1,4 +1,4 @@
-[![Aeon](http://lone-chamois.com/cryptoknight/Aeon.jpg)](https://turtlecoin.lol/ "Aeon")
+[![Aeon](http://lone-chamois.com/cryptoknight/Aeon.jpg)](http://www.aeon.cash/ "Aeon")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Lite-Variant1<br>
@@ -8,9 +8,9 @@ Blocktime: 30 seconds<br>
 Maturity depth: 40 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 0.5 minutes x 40 blocks = 20 minutes (+-20% depends on network)<br>
-[Aeon Website](https://turtlecoin.lol/)<br>
+[Aeon Website](http://www.aeon.cash/)<br>
 [Aeon Whitepaper (NULL)](#)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2872287.0)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=641696.0)<br>
 [Aeon Source code](https://github.com/turtlecoin)<br>
 [Aeon Blockchain explorer](http://blocks.turtle.link/)<br>
 [Aeon Discord server](https://discordapp.com/invite/NZ7QYJA)<br>
