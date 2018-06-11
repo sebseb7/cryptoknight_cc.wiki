@@ -3,11 +3,11 @@
 ## Short Information
 Mining Algorithm: Cryptonight-Variant1<br>
 [Electroneum Mining Pool](http://cryptoknight.cc/etn/)<br>
-Supply: 184,470,000,000<br>
+Supply: 21,000,000,000<br>
 Blocktime: 120 seconds<br>
-Maturity depth: 60 blocks<br>
+Maturity depth: 18 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
+Since first mined -> 2 minutes x 18 blocks = 36 minutes (+-20% depends on network)<br>
 [Electroneum Website](https://electroneum.com/)<br>
 [Electroneum Whitepaper](http://electroneum.com/overview-white-paper.pdf)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2353282.0)<br>
