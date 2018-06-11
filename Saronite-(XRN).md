@@ -1,4 +1,4 @@
-[![Saronite](http://lone-chamois.com/cryptoknight/Saronite.jpg)](https://www.italocoin.com/ "Saronite")
+[![Saronite](http://lone-chamois.com/cryptoknight/Saronite.jpg)](https://saronite.io/ "Saronite")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
