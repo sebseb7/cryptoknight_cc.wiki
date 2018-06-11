@@ -17,7 +17,7 @@ Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on netwo
 [Aeon Steem](http://www.steemit.com/trending/aeon)<br>
 
 ## Aeon Wallet
-[Releases-Wallet](#)<br>
+[Releases-Wallet](https://github.com/aeonix/aeon/releases)<br>
 
 ## Compatible Software Miners
 Null<br>
