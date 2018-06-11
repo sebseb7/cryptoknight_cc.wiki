@@ -23,6 +23,9 @@
 ~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtlecoin-(TRTL))<br>
 ~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
 
+* cryptonight-stellite<br>
+~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
+
 * cryptonight-variant1<br>
 ~ [BBS](https://github.com/sebseb7/cryptoknight_cc/wiki/BBScoin-(BBS))<br>
 ~ [ELYA](https://github.com/sebseb7/cryptoknight_cc/wiki/Elyacoin-%5BElyatel%5D-(ELYA))<br>
@@ -31,7 +34,6 @@
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
 ~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [XMV](https://github.com/sebseb7/cryptoknight_cc/wiki/MoneroV-(XMV))<br>
-~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * cryptonight<br>
 ~ [B2B](https://github.com/sebseb7/cryptoknight_cc/wiki/B2B-(B2B))<br>
