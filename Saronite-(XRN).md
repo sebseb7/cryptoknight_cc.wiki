@@ -3,16 +3,16 @@
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
 [Saronite Mining Pool](http://cryptoknight.cc/saronite/)<br>
-Supply: 18,446,744<br>
-Blocktime: 180 seconds<br>
+Supply: 90,000,000<br>
+Blocktime: 60 seconds<br>
 Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 3 minutes x 60 blocks = 180 minutes (+-15% depends on network)<br>
-[Saronite Website](https://www.italocoin.com/)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=3122277.0)<br>
-[Saronite Discord server](https://discord.gg/GMnuCdK)<br>
+Since first mined -> 1 minute x 60 blocks = 60 minutes (+-20% depends on network)<br>
+[Saronite Website](https://saronite.io/)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=4004235)<br>
+[Saronite Discord server](https://discord.gg/EpxZbRE)<br>
 [Saronite Source code](https://github.com/italocoin-project)<br>
-[Saronite Blockchain explorer](https://explorer.italocoin.com/)<br>
+[Saronite Blockchain explorer](http://explorer.saronite.io/)<br>
 [Saronite Twitter](https://twitter.com/italocoin)<br>
 [Saronite Telegram](https://t.me/joinchat/GnlFYxKikj2wnGPxzczVgw)<br>
 [Saronite Reddit](https://www.reddit.com/r/ITALOCOIN/)<br>
