@@ -16,7 +16,7 @@
 ~ [XRN](https://github.com/sebseb7/cryptoknight_cc/wiki/Saronite-(XRN))<br>
 
 * cryptonight-lite-bittube<br>
-~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
+~ [TUBE](https://github.com/sebseb7/cryptoknight_cc/wiki/Interplanetary-Broadcast-Coin-(IPBC))<br>
 
 * cryptonight-lite-variant1<br>
 ~ [IRD](https://github.com/sebseb7/cryptoknight_cc/wiki/Iridium-(IRD))<br>
