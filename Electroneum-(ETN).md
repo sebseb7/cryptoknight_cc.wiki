@@ -9,14 +9,17 @@ Maturity depth: 18 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 18 blocks = 36 minutes (+-20% depends on network)<br>
 [Electroneum Website](https://electroneum.com/)<br>
-[Electroneum Whitepaper](http://electroneum.com/overview-white-paper.pdf)<br>
+[Electroneum Forum & FAQ](http://electroneumtalk.proboards.com/thread/8/electroneum-faq)<br>
+[Electroneum Overview Whitepaper](http://electroneum.com/overview-white-paper.pdf)<br>
+[Electroneum Technical Whitepaper](http://electroneum.com/technical-white-paper.pdf)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2353282.0)<br>
 [Electroneum Source code](https://github.com/electroneum)<br>
 [Electroneum Blockchain explorer](https://blockexplorer.electroneum.com/)<br>
-[Electroneum Twitter](https://twitter.com/bbscoin_xyz)<br>
-[Electroneum Reddit](https://www.reddit.com/r/BBSCoin/)<br>
-[Electroneum Discord server](https://discord.gg/SDTJQfK) (Multi language)<br>
-[Electroneum Telegram](https://t.me/bbscoin) (Multi language)<br>
+[Electroneum Twitter](https://twitter.com/electroneum?lang=en)<br>
+[Electroneum Facebook](https://facebook.com/electroneum/)<br>
+[Electroneum Reddit](https://www.reddit.com/r/Electroneum/)<br>
+[Electroneum Discord server](https://discord.gg/PwYJUca)<br>
+[Electroneum Telegram](https://t.me/joinchat/DxoSakHOdk5mqsE-LelfVg)<br>
 
 
 ## Electroneum Wallet
