@@ -1,4 +1,4 @@
-[![BitTube](http://lone-chamois.com/cryptoknight/IPBC.jpg)](https://bit.tube/ "BitTube")
+[![BitTube](http://lone-chamois.com/cryptoknight/IPBC.jpg)](https://coin.bit.tube/ "BitTube")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Lite-BitTube-variant<br>
@@ -8,19 +8,19 @@ Blocktime: 120 seconds<br>
 Maturity depth: 10 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on network)<br>
-[BitTube Website](https://ipbc.io/)<br>
-[BitTube Whitepaper](https://ipbc.io/pdf/press/ipbc-press-release-2018-02-20.pdf)<br>
+[BitTube Website](https://coin.bit.tube/)<br>
+[BitTube Whitepaper](https://coin.bit.tube/whitepaper.pdf)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2856278.0)<br>
 [BitTube Source code](https://github.com/ipbc-dev)<br>
-[BitTube Blockchain explorer](https://explorer.ipbc.io/)<br>
-[BitTube Twitter](https://twitter.com/ipbc_dev)<br>
-[BitTube Facebook](https://www.facebook.com/interplanetaryBroadcast/)<br>
+[BitTube Blockchain explorer](https://explorer.bit.tube/)<br>
+[BitTube Twitter](https://twitter.com/BitTubeApp)<br>
+[BitTube Facebook](https://www.facebook.com/pg/bit.tube.official)<br>
 [BitTube Discord server](https://discord.gg/6j4swzy)<br>
 [BitTube Telegram](https://t.me/ipbcenglish)<br>
-[BitTube Press](https://ipbc.io/press/)<br>
-[BitTube Blog](https://ipbc.io/blog/)<br>
+[BitTube Press](https://coin.bit.tube/press/)<br>
+[BitTube Blog](https://coin.bit.tube/blog/)<br>
 [BitTube Streaming media](https://bit.tube/)<br>
-[BitTube Market-cap](https://coinmarketcap.com/currencies/interplanetary-broadcast-coin/)<br>
+[BitTube Market-cap](https://coinmarketcap.com/currencies/bit-tube/)<br>
 
 ## BitTube Wallet
 [Releases-Wallet](https://github.com/ipbc-dev/ipbc-wallet/releases)<br>
@@ -35,8 +35,9 @@ Null<br>
 Null<br>
 
 ## BitTube Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_IPBC&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_IPBC&ref=620) (XMR pair)<br>
-[Crex24](https://crex24.com/exchange/XTL-IPBC)<br>
-[Livecoin](https://www.livecoin.net/en/trade/index?currencyPair=IPBC%2FBTC)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-IPBC)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_TUBE&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_TUBE&ref=620) (LTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_TUBE&ref=620) (XMR pair)<br>
+[Crex24](https://crex24.com/exchange/TUBE-BTC)<br>
+[Livecoin](https://www.livecoin.net/en/trade/index?currencyPair=TUBE%2FBTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-TUBE)<br>
