@@ -21,12 +21,8 @@ Since first mined -> 1 minute x 60 blocks = 60 minutes (+-20% depends on network
 
 ## Saronite Wallet
 [Releases-CLI-Wallet](https://github.com/Saronite/saronite/releases)<br>
-[Linux-CLI-Wallet-64bit](https://github.com/Saronite/saronite/releases/download/v1.1.HF/saronite-linux64-HF.tar.bz2)<br>
-[Windows-CLI-Wallet-64bit](https://github.com/Saronite/saronite/releases/download/v1.1.HF/saronite-win64-HF.zip)<br>
-[Releases-GUI-Wallet](https://github.com/Saronite/saronite-gui-wallet/releases)<br>
-[Releases-GUI-Remote-Wallet](https://github.com/Saronite/saronite-remote-wallet/releases)<br>
-[Linux-GUI-Remote-Wallet-64bit](https://github.com/Saronite/saronite-remote-wallet/releases/download/v1.0.0/SaroniteRW-linux64.tar.bz2)<br>
-[Windows-GUI-Remote-Wallet-64bit](https://github.com/Saronite/saronite-remote-wallet/releases/download/v1.0.0/SaroniteRW-win64.zip)<br>
+[Linux-CLI-Wallet-64bit](https://github.com/Saronite/saronite/releases/download/v2.0/saronite-linux64-2.0.tar.bz2)<br>
+[Windows-CLI-Wallet-64bit](https://github.com/Saronite/saronite/releases/download/v2.0/saronite-win64-2.0.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
