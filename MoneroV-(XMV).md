@@ -18,6 +18,7 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [MoneroV Reddit](https://www.reddit.com/r/MoneroV/)<br>
 
 ## MoneroV Wallet
+[Linux-CLI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-cli-linux-0.13.tar.gz)<br>
 [MacOS-CLI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-cli-osx-0.13.zip)<br>
 [MacOS-GUI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-wallet-gui-osx-0.13.zip)<br>
 [Windows-CLI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-cli-win64-0.13.zip)<br>
@@ -32,4 +33,6 @@ Null<br>
 
 ## MoneroV Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_XMV&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_XMV&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_XMV&ref=620) (XMR pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-XMV)<br>
