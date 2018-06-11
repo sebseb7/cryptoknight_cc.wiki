@@ -37,6 +37,7 @@ Null<br>
 
 ## Niobio Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_NBR&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_NBR&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_NBR&ref=620) (XMR pair)<br>
 [Crex24](https://crex24.com/exchange/NBR-BTC)<br>
 [FXCBit](https://fxcbit.com/)<br>
