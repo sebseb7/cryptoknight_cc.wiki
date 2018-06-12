@@ -34,3 +34,4 @@ Null<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_SOLACE&ref=620) (XMR pair)<br>
 [PalitanX](https://palitanx.com/exchange/BTC-SOLACE) (BTC pair)<br>
 [PalitanX](https://palitanx.com/exchange/CIV-SOLACE) (CIV pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-SOLACE)<br>
