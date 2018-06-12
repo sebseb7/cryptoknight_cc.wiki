@@ -22,6 +22,7 @@ Since first mined -> 175 seconds x 20 blocks = 58 minutes (+-15% depends on netw
 [Iridium Wiki documentation](https://wiki.ird.cash/)<br>
 
 ## Iridium Wallet
+[Releases-Wallet](https://github.com/iridiumdev/iridium-wallet/releases)<br>
 [Linux-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.linux.AppImage)<br>
 [MacOS-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.MacOs.zip)<br>
 [Windows-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.Windows.zip)<br>
