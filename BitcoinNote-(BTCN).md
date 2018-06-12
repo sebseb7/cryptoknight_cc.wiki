@@ -26,5 +26,8 @@ Null<br>
 Null<br>
 
 ## BitcoinNote Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_BTCN&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_BTCN&ref=620) (LTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_BTCN&ref=620) (XMR pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/BTCN/BTC) (BTC pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/BTCN/ETH) (ETHpair)<br>
