@@ -24,11 +24,6 @@ Since first mined -> 4 minutes x 10 blocks = 40 minutes (+-20% depends on networ
 ## Niobio Wallet
 [Releases-CLI-Wallet](https://github.com/niobio-cash/niobio-node-daemon/releases)<br>
 [Releases-GUI-Wallet](https://github.com/niobio-cash/niobio-wallet/releases)<br>
-[Linux-GUI-Wallet-64bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.linux64.GUI.1-3-3.zip)<br>
-[Mac-GUI-Wallet-64bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.macos.10-13.GUI.1-3-3.dmg)<br>
-[Windows-GUI-Wallet-32bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.win32.GUI.1-3-3.zip)<br>
-[Windows-GUI-Wallet-64bit](https://github.com/niobio-cash/niobio-wallet/releases/download/v1.3.3/niobio-cash.win64.GUI.1-3-3.zip)<br>
-
 
 ## Compatible Software Miners
 Null<br>
