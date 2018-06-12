@@ -33,5 +33,8 @@ Null<br>
 Null<br>
 
 ## B2B Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_B2B&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_B2B&ref=620) (LTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_B2B&ref=620) (XMR pair)<br>
 [OctaEx](https://octaex.com/trade/index/market/bb_btc)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/B2B/BTC)<br>
