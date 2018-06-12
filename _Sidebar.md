@@ -44,7 +44,6 @@
 * cryptonight<br>
 ~ [B2B](https://github.com/sebseb7/cryptoknight_cc/wiki/B2B-(B2B))<br>
 ~ [BTCN](https://github.com/sebseb7/cryptoknight_cc/wiki/BitcoinNote-(BTCN))<br>
-~ [DERO](https://github.com/sebseb7/cryptoknight_cc/wiki/Dero-(DERO))<br>
 ~ [EDL](https://github.com/sebseb7/cryptoknight_cc/wiki/EDollar-(EDL))<br>
 ~ [KRB](https://github.com/sebseb7/cryptoknight_cc/wiki/Karbo-(KRB))<br>
 ~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
