@@ -20,8 +20,8 @@ Since first mined -> 90 seconds x 20 blocks = 30 minutes (+-20% depends on netwo
 [Arto Telegram](https://t.me/artocoin) (Bahasa)<br>
 
 ## Arto Wallet
-[Releases-CLI-Wallet](https://github.com/artocash/arto/releases/tag/v1.0.2)<br>
-[Releases-GUI-Wallet](https://github.com/artocash/artowallet/releases/tag/v.1.0.2)<br>
+[Releases-CLI-Wallet](https://github.com/artocash/arto/releases)<br>
+[Releases-GUI-Wallet](https://github.com/artocash/artowallet/releases)<br>
 
 ## Compatible Software Miners
 Null<br>
