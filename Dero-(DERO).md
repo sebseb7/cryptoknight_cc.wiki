@@ -1,1 +1,0 @@
-![Dero](http://www.ubudcoffeeculture.com/images-backup/Dero.jpg)
