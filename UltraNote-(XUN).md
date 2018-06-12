@@ -23,8 +23,8 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [UltraNote Discord server](https://discord.gg/Dhkjzz5)<br>
 
 ## UltraNote Wallet
-[CLI-Wallet-64bit](#)<br>
-[GUI-Wallet-64bit](#)<br>
+[Releases-Wallet](https://github.com/xun-project/UltraNoteWallet/releases)<br>
+[GUI-Wallet](https://github.com/xun-project/UltraNoteWallet/releases/tag/1.0.6-beta)<br>
 
 ## Compatible Software Miners
 Null<br>
@@ -32,8 +32,9 @@ Null<br>
 
 ## UltraNote Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_XUN&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_XUN&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_XUN&ref=620) (XMR pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/XUN/BTC) (BTC pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/XUN/ETH) (ETH pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/XUN/LTC) (LTC pair)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-MSR)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-XUN)<br>
