@@ -9,7 +9,6 @@ Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
 [Masari Website](https://getmasari.org/)<br>
-[Masari Whitepaper (NULL)](#)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2159114.0)<br>
 [Masari Source code](https://github.com/masari-project)<br>
 [Masari Blockchain explorer](https://msrchain.net/)<br>
