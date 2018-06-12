@@ -22,9 +22,8 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Qwerty Discord server](https://discordapp.com/invite/rUkfnpC)<br>
 
 ## Qwerty Wallet
-[Linux-Ubuntu-Wallet](https://qwertycoin.org/get/gui/latest/linux)<br>
-[Windows-Wallet-32bit](https://qwertycoin.org/get/gui/latest/windows32)<br>
-[Windows-Wallet-64bit](https://qwertycoin.org/get/gui/latest/windows64)<br>
+[Releases-CLI-Wallet](https://github.com/qwertycoin-org/qwertycoin/releases)<br>
+[Releases-GUI-Wallet](https://github.com/qwertycoin-org/qwertycoin-gui/releases)<br>
 
 **Instructions**: [Qwertycoin wallet manual](https://qwertycoin.org/docs/qwertycoin-wallet-manual/)<br>
 
