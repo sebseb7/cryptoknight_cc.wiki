@@ -30,6 +30,9 @@ Null<br>
 Null<br>
 
 ## Intense Exchanges
+[Altex Exchange](https://altex.exchange/markets&pair=BTC_ITNS&ref=620) (BTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=LTC_ITNS&ref=620) (LTC pair)<br>
+[Altex Exchange](https://altex.exchange/markets&pair=XMR_ITNS&ref=620) (XMR pair)<br>
 [Stocks Exchange](https://stocks.exchange/trade/ITNS/BTC) (BTC pair)<br>
 [Stocks Exchange](https://stocks.exchange/trade/ITNS/ETH) (ETH pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-ITNS)<br>
