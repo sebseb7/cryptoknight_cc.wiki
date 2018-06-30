@@ -1,7 +1,7 @@
 [![Stellite](http://lone-chamois.com/cryptoknight/Stellite.jpg)](https://stellite.cash/ "Stellite")
 
 ## Short Information
-Mining Algorithm: Cryptonight_V7_Stellite<br>
+Mining Algorithm: Cryptonight_Stellite<br>
 [Stellite Mining Pool](http://cryptoknight.cc/stellite/)<br>
 Supply: 21,000,000,000<br>
 Blocktime: 60 seconds<br>
