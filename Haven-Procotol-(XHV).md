@@ -1,7 +1,7 @@
 [![Haven Procotol](http://lone-chamois.com/cryptoknight/Haven.jpg)](https://havenprotocol.com/ "Haven Procotol")
 
 ## Short Information
-Mining Algorithm: Cryptonight-Heavy<br>
+Mining Algorithm: Cryptonight-Haven<br>
 [Haven Mining Pool](http://cryptoknight.cc/haven/)<br>
 Supply: 18,400,000 coins before tail emission<br>
 Blocktime: 120 seconds<br>
