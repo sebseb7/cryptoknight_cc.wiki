@@ -1,7 +1,7 @@
 [![Masari](http://lone-chamois.com/cryptoknight/Masari.jpg)](https://getmasari.org/ "Masari")
 
 ## Short Information
-Mining Algorithm: Cryptonight-Variant1<br>
+Mining Algorithm: Cryptonight-Fast<br>
 [Masari Mining Pool](http://cryptoknight.cc/msr/)<br>
 Supply: 18.5 million (with tail emission)<br>
 Blocktime: 120 seconds<br>
