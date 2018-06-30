@@ -3,11 +3,13 @@
 [**General Information**](https://github.com/sebseb7/cryptoknight_cc/wiki/General-Information)
 
 **Coin list**
-* Cryptonight_Alloy<br>
-~ [XAO](https://github.com/sebseb7/cryptoknight_cc/wiki/Alloy-(XAO))<br>
-
-* Cryptonight_Arto<br>
+* Cryptonight_Custom<br>
+~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [RTO](https://github.com/sebseb7/cryptoknight_cc/wiki/Arto-(RTO))<br>
+~ [TUBE](https://github.com/sebseb7/cryptoknight_cc/wiki/BitTube-(TUBE))<br>
+~ [XAO](https://github.com/sebseb7/cryptoknight_cc/wiki/Alloy-(XAO))<br>
+~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
+~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-Procotol-(XHV))<br>
 
 * Cryptonight_Heavy<br>
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
@@ -15,20 +17,13 @@
 ~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
-~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-Procotol-(XHV))<br>
 ~ [XRN](https://github.com/sebseb7/cryptoknight_cc/wiki/Saronite-(XRN))<br>
-
-* Cryptonight_Lite_IPBC<br>
-~ [TUBE](https://github.com/sebseb7/cryptoknight_cc/wiki/BitTube-(TUBE))<br>
 
 * Cryptonight_Lite_V7<br>
 ~ [AEON](https://github.com/sebseb7/cryptoknight_cc/wiki/Aeon-(AEON))<br>
 ~ [IRD](https://github.com/sebseb7/cryptoknight_cc/wiki/Iridium-(IRD))<br>
 ~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtlecoin-(TRTL))<br>
 ~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
-
-* Cryptonight_V7_Stellite<br>
-~ [XTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Stellite-(XTL))<br>
 
 * Cryptonight_V7<br>
 ~ [BBS](https://github.com/sebseb7/cryptoknight_cc/wiki/BBScoin-(BBS))<br>
@@ -37,7 +32,6 @@
 ~ [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))<br>
 ~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
-~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [WOW](https://github.com/sebseb7/cryptoknight_cc/wiki/Wownero-(WOW))<br>
 ~ [XMV](https://github.com/sebseb7/cryptoknight_cc/wiki/MoneroV-(XMV))<br>
 
