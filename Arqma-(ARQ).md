@@ -15,6 +15,7 @@ Since first mined -> 4 minutes x 18 blocks = 72 minutes (+-20% depends on networ
 [Arqma Blockchain explorer](https://blockexplorer.arqma.com/)<br>
 [Arqma Discord server](https://discord.gg/s9BQpJT)<br>
 [Arqma Telegram](https://t.me/joinchat/HNpOMRIiNSoCn0zYrAOofw)<br>
+[Arqma Facebook](https://www.facebook.com/ARQMAnetwork)<br>
 
 ## Arqma Wallet
 [Releases-Wallet](#)<br>
