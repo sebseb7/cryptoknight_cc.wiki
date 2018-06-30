@@ -11,20 +11,19 @@ Since first mined -> 4 minutes x 18 blocks = 72 minutes (+-20% depends on networ
 [Arqma Website](https://arqma.com/)<br>
 [Arqma Whitepaper (NULL)](#)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=4474605.0)<br>
-[Arqma Source code](https://github.com/Triton-io)<br>
-[Arqma Blockchain explorer](http://explorer.tritonproject.org/)<br>
-[Arqma Twitter](https://twitter.com/ProjectTriton)<br>
-[Arqma Discord server](https://discord.gg/t66xJ4G)<br>
-[Arqma Reddit](https://www.reddit.com/r/TritonCurrency/)<br>
+[Arqma Source code](https://github.com/arqma)<br>
+[Arqma Blockchain explorer](https://blockexplorer.arqma.com/)<br>
+[Arqma Discord server](https://discord.gg/s9BQpJT)<br>
+[Arqma Telegram](https://t.me/joinchat/HNpOMRIiNSoCn0zYrAOofw)<br>
 
 ## Arqma Wallet
-[Releases-Wallet](https://github.com/Triton-io/triton-wallet/releases)<br>
+[Releases-Wallet](#)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
-## Triton Exchanges
+## Arqma Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_ARQ&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_ARQ&ref=620) (LTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=XMR_ARQ&ref=620) (XMR pair)<br>
