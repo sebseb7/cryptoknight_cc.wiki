@@ -2,22 +2,22 @@
 
 ## Short Information
 Mining Algorithm: Cryptonight-Lite-Variant1<br>
-[Triton Mining Pool](http://cryptoknight.cc/arq/)<br>
-Supply: 84,000,000<br>
-Blocktime: 180 seconds<br>
-Maturity depth: 30 blocks<br>
+[Arqma Mining Pool](http://cryptoknight.cc/arq/)<br>
+Supply: 50,000,000<br>
+Blocktime: 240 seconds<br>
+Maturity depth: 18 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on network)<br>
-[Triton Website](https://arqma.com/)<br>
-[Triton Whitepaper (NULL)](#)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2944793.0)<br>
-[Triton Source code](https://github.com/Triton-io)<br>
-[Triton Blockchain explorer](http://explorer.tritonproject.org/)<br>
-[Triton Twitter](https://twitter.com/ProjectTriton)<br>
-[Triton Discord server](https://discord.gg/t66xJ4G)<br>
-[Triton Reddit](https://www.reddit.com/r/TritonCurrency/)<br>
+Since first mined -> 4 minutes x 18 blocks = 72 minutes (+-20% depends on network)<br>
+[Arqma Website](https://arqma.com/)<br>
+[Arqma Whitepaper (NULL)](#)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=4474605.0)<br>
+[Arqma Source code](https://github.com/Triton-io)<br>
+[Arqma Blockchain explorer](http://explorer.tritonproject.org/)<br>
+[Arqma Twitter](https://twitter.com/ProjectTriton)<br>
+[Arqma Discord server](https://discord.gg/t66xJ4G)<br>
+[Arqma Reddit](https://www.reddit.com/r/TritonCurrency/)<br>
 
-## Triton Wallet
+## Arqma Wallet
 [Releases-Wallet](https://github.com/Triton-io/triton-wallet/releases)<br>
 
 ## Compatible Software Miners
