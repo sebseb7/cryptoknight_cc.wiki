@@ -21,6 +21,7 @@
 
 * Cryptonight_Lite_V7<br>
 ~ [AEON](https://github.com/sebseb7/cryptoknight_cc/wiki/Aeon-(AEON))<br>
+~ [ARQ](https://github.com/sebseb7/cryptoknight_cc/wiki/Arqma-(ARQ))<br>
 ~ [IRD](https://github.com/sebseb7/cryptoknight_cc/wiki/Iridium-(IRD))<br>
 ~ [TRTL](https://github.com/sebseb7/cryptoknight_cc/wiki/Turtlecoin-(TRTL))<br>
 ~ [TRIT](https://github.com/sebseb7/cryptoknight_cc/wiki/Triton-(TRIT))<br>
