@@ -24,9 +24,9 @@ Since first mined -> 2 minutes x 18 blocks = 36 minutes (+-20% depends on networ
 
 ## Electroneum Wallet
 [Releases-Wallet](https://github.com/electroneum/electroneum/releases)<br>
-[Linux-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.0.0.0/electroneum-linux-x64-v2.0.0.0.tar.bz2)<br>
-[Mac-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.0.0.0/electroneum-macOS-x64-v2.0.0.0.tar.bz2)<br>
-[Windows-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.0.0.0/electroneum-win-x64-v2.0.0.0.zip)<br>
+[Linux-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.1.0.0/electroneum-linux-x64-v2.1.0.0.tar.gz)<br>
+[Mac-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.1.0.0/electroneum-macOS-x64-v2.1.0.0.tar.gz)<br>
+[Windows-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.1.0.0/electroneum-win-x64-v2.1.0.0.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
