@@ -33,8 +33,7 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [Windows-Wallet-64bit](https://github.com/ipbc-dev/bittube-wallet/releases/download/1.1.4.0/Bittube-Wallet-win-x64-v1.1.4.0.zip)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+[BitTube Miner](https://github.com/ipbc-dev/bittube-miner/releases)<br>
 
 ## BitTube Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_TUBE&ref=620) (BTC pair)<br>
