@@ -25,12 +25,8 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [BitTube Market-cap](https://coinmarketcap.com/currencies/bit-tube/)<br>
 
 ## BitTube Wallet
-[Releases-Wallet](https://github.com/ipbc-dev/bittube-wallet/releases)<br>
-[Linux-Wallet-32bit](https://github.com/ipbc-dev/bittube-wallet/releases/download/1.1.4.0/Bittube-Wallet-linux-x86-v1.1.4.0.zip)<br>
-[Linux-Wallet-64bit](https://github.com/ipbc-dev/bittube-wallet/releases/download/1.1.4.0/Bittube-Wallet-linux-x64-v1.1.4.0.zip)<br>
-[Mac-Wallet-64bit](https://github.com/ipbc-dev/bittube-wallet/releases/download/1.1.4.0/Bittube-Wallet-mac-x64-v1.1.4.0.zip)<br>
-[Windows-Wallet-32bit](https://github.com/ipbc-dev/bittube-wallet/releases/download/1.1.4.0/Bittube-Wallet-win-x86-v1.1.4.0.zip)<br>
-[Windows-Wallet-64bit](https://github.com/ipbc-dev/bittube-wallet/releases/download/1.1.4.0/Bittube-Wallet-win-x64-v1.1.4.0.zip)<br>
+[Releases-CLI-Wallet](https://github.com/ipbc-dev/bittube/releases)<br>
+[Releases-GUI-Wallet](https://github.com/ipbc-dev/bittube-wallet-gui/releases)<br>
 
 ## Compatible Software Miners
 [BitTube Miner](https://github.com/ipbc-dev/bittube-miner/releases)<br>
