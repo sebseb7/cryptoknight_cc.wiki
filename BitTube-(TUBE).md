@@ -22,6 +22,7 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [BitTube Press](https://coin.bit.tube/press/)<br>
 [BitTube Blog](https://coin.bit.tube/blog/)<br>
 [BitTube Streaming media](https://bit.tube/)<br>
+[BitTube Adult Content](https://xxx.bit.tube/)<br>
 [BitTube Market-cap](https://coinmarketcap.com/currencies/bit-tube/)<br>
 
 ## BitTube Wallet
