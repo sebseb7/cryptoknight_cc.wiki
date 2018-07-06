@@ -19,11 +19,11 @@ Since first mined -> 3 minutes x 60 blocks = 180 minutes (+-15% depends on netwo
 [Italocoin Blog](https://www.italocoin.com/blog/all)<br>
 
 ## Italocoin Wallet
-[Windows-CLI-Wallet-32bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.1.0/italocoin-WIN-x32-v0.12.1.0.zip)<br>
-[Windows-CLI-Wallet-64bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.1.0/italocoin-WIN-x64-v0.12.1.0.zip)<br>
-[Windows-GUI-Wallet-32bit](https://github.com/italocoin-project/italocoin-core/releases/download/v0.12.1.0/italocoin-gui-win-x32-v0.12.1.0.zip)<br>
-[Windows-GUI-Wallet-64bit](https://github.com/italocoin-project/italocoin-core/releases/download/v0.12.1.0/italocoin-gui-win-x64-v0.12.1.0.zip)<br>
-[Linux-CLI-Wallet-32bit-64bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.1.0/italocoin-linux-x86_64-v0.12.1.0.zip)<br>
+[Linux-CLI-Wallet-32bit-64bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.2.0/italocoin-linux-x86_64-v0.12.2.0.zip)<br>
+[Mac-CLI-Wallet-32bit-64bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.2.0/italocoin-cli-v0.12.2.0-macos10.13.zip)<br>
+[Windows-CLI-Wallet-32bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.2.0/italocoin-WIN-x32-v0.12.2.0.zip)<br>
+[Windows-CLI-Wallet-64bit](https://github.com/italocoin-project/italocoin/releases/download/v0.12.2.0/italocoin-WIN-x64-v0.12.2.0.zip)<br>
+[Windows-GUI-Wallet-64bit](https://github.com/italocoin-project/italocoin-gui/releases/download/v0.12.2.0/italocoin-gui-win-x64-v0.12.2.0.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
