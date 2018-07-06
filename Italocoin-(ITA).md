@@ -26,8 +26,7 @@ Since first mined -> 3 minutes x 60 blocks = 180 minutes (+-15% depends on netwo
 [Windows-GUI-Wallet-64bit](https://github.com/italocoin-project/italocoin-gui/releases/download/v0.12.2.0/italocoin-gui-win-x64-v0.12.2.0.zip)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+[Italocoin Miner](https://github.com/italocoin-project/xmr-stak/releases)<br>
 
 ## Italocoin Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_ITA&ref=620) (BTC pair)<br>
