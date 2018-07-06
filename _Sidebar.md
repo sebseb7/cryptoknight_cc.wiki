@@ -29,7 +29,6 @@
 * Cryptonight_V7<br>
 ~ [BBS](https://github.com/sebseb7/cryptoknight_cc/wiki/BBScoin-(BBS))<br>
 ~ [ELYA](https://github.com/sebseb7/cryptoknight_cc/wiki/Elyacoin-%5BElyatel%5D-(ELYA))<br>
-~ [ETN](https://github.com/sebseb7/cryptoknight_cc/wiki/Electroneum-(ETN))<br>
 ~ [GRFT](https://github.com/sebseb7/cryptoknight_cc/wiki/Graft-(GRFT))<br>
 ~ [ITNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Intense-(ITNS))<br>
 ~ [LNS](https://github.com/sebseb7/cryptoknight_cc/wiki/Lines-(LNS))<br>
@@ -40,6 +39,7 @@
 ~ [B2B](https://github.com/sebseb7/cryptoknight_cc/wiki/B2B-(B2B))<br>
 ~ [BTCN](https://github.com/sebseb7/cryptoknight_cc/wiki/BitcoinNote-(BTCN))<br>
 ~ [EDL](https://github.com/sebseb7/cryptoknight_cc/wiki/EDollar-(EDL))<br>
+~ [ETN](https://github.com/sebseb7/cryptoknight_cc/wiki/Electroneum-(ETN))<br>
 ~ [KRB](https://github.com/sebseb7/cryptoknight_cc/wiki/Karbo-(KRB))<br>
 ~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
 ~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
