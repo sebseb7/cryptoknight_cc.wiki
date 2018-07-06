@@ -12,7 +12,9 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [BitTube Whitepaper](https://coin.bit.tube/whitepaper.pdf)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2856278.0)<br>
 [BitTube Source code](https://github.com/ipbc-dev)<br>
-[BitTube Blockchain explorer](https://explorer.bit.tube/)<br>
+[BitTube Blockchain explorer 1](https://seed1.bit.tube/)<br>
+[BitTube Blockchain explorer 2](https://seed2.bit.tube/)<br>
+[BitTube Blockchain explorer 3](https://seed3.bit.tube/)<br>
 [BitTube Twitter](https://twitter.com/BitTubeApp)<br>
 [BitTube Facebook](https://www.facebook.com/pg/bit.tube.official)<br>
 [BitTube Discord server](https://discord.gg/6j4swzy)<br>
