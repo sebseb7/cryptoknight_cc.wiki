@@ -4,6 +4,7 @@
 
 **Coin list**
 * Cryptonight_Custom<br>
+~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [RTO](https://github.com/sebseb7/cryptoknight_cc/wiki/Arto-(RTO))<br>
 ~ [TUBE](https://github.com/sebseb7/cryptoknight_cc/wiki/BitTube-(TUBE))<br>
@@ -12,7 +13,6 @@
 ~ [XHV](https://github.com/sebseb7/cryptoknight_cc/wiki/Haven-Procotol-(XHV))<br>
 
 * Cryptonight_Heavy<br>
-~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [LOK](https://github.com/sebseb7/cryptoknight_cc/wiki/Loki-(LOK))<br>
 ~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
