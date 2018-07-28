@@ -65,6 +65,10 @@ xmrigCC-amd<br>
 https://github.com/Bendr0id/xmrigCC-amd/releases<br>
 https://github.com/Bendr0id/xmrigCC-amd/releases/latest<br>
 
+BXBminer<br>
+https://bitcointalk.org/index.php?topic=4496108.0<br>
+https://github.com/BixBite-project/bxb-miner/releases<br>
+
 ## BitTube Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_TUBE&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_TUBE&ref=620) (LTC pair)<br>
