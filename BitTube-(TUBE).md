@@ -41,6 +41,10 @@ CastXMR<br>
 http://www.gandalph3000.com/<br>
 http://www.gandalph3000.com/download/<br>
 
+XMRstak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
 ## BitTube Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_TUBE&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_TUBE&ref=620) (LTC pair)<br>
