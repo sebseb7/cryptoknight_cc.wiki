@@ -26,8 +26,33 @@ Since first mined -> 1 minutes x 18 blocks = 18 minutes (+-20% depends on networ
 [Releases-GUI-Wallet](https://github.com/stellitecoin/StelliteGUI/releases)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+XTL-miner<br>
+https://github.com/stellitecoin/xtl-stak/releases<br>
+https://github.com/stellitecoin/xtlrig/releases<br>
+
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Stellite Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_XTL&ref=620) (BTC pair)<br>
