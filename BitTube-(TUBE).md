@@ -41,7 +41,7 @@ CastXMR<br>
 http://www.gandalph3000.com/<br>
 http://www.gandalph3000.com/download/<br>
 
-XMRstak<br>
+XMR-stak<br>
 https://github.com/fireice-uk/xmr-stak/releases<br>
 https://github.com/fireice-uk/xmr-stak/releases/latest<br>
 
