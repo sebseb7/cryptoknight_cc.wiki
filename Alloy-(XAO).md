@@ -9,7 +9,6 @@ Maturity depth: 30 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on network)<br>
 [Alloy Website](https://alloyproject.org/)<br>
-[Alloy Whitepaper (NULL)](#)<br>
 [Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=3002653.0)<br>
 [Alloy Source code](https://github.com/alloyproject)<br>
 [Alloy Blockchain explorer](https://alloyexplorer.com)<br>
