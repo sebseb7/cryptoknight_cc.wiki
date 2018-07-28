@@ -23,8 +23,12 @@ Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on networ
 [Releases-GUI-Wallet](https://github.com/alloyproject/alloy-gui/releases)<br>
 
 ## Compatible Software Miners
-SRBminer [Website](http://www.srbminer.com/)<br>
-SRBminer [Bitcointalk Thread](https://bitcointalk.org/index.php?topic=3167363.0)<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+XAO-stak<br>
+https://github.com/alloyproject/alloy/releases<br>
 
 ## Alloy Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_XAO&ref=620) (BTC pair)<br>
