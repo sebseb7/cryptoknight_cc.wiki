@@ -1,7 +1,5 @@
 [**Homepage**](https://github.com/sebseb7/cryptoknight_cc/wiki)
 
-[**General Information**](https://github.com/sebseb7/cryptoknight_cc/wiki/General-Information)
-
 **Coin list**
 * Cryptonight_Custom<br>
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
