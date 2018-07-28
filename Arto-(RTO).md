@@ -31,6 +31,18 @@ https://bitcointalk.org/index.php?topic=3167363.0<br>
 RTO-stak<br>
 https://github.com/artocash/arto-miner/releases<br>
 
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
+
 ## Arto Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_RTO&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_RTO&ref=620) (LTC pair)<br>
