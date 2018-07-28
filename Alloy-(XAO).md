@@ -23,7 +23,8 @@ Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on networ
 
 ## Compatible Software Miners
 SRBminer<br>
-https://github.com/ipbc-dev/bittube-miner/releases<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
 
 XAO-stak<br>
 https://github.com/alloyproject/alloy/releases<br>
