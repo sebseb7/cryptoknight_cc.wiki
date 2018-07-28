@@ -25,9 +25,6 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Windows-GUI-Wallet-64bit](https://github.com/havenprotocol/haven/releases/download/3.0.0/haven-gui-windows-3.0.0.zip)<br>
 
 ## Compatible Software Miners
-BitTube-miner<br>
-https://github.com/ipbc-dev/bittube-miner/releases<br>
-
 SRBminer<br>
 http://www.srbminer.com/<br>
 https://bitcointalk.org/index.php?topic=3167363.0<br>
