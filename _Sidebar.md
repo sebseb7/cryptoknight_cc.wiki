@@ -42,14 +42,3 @@
 ~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
 ~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
 ~ [XUN](https://github.com/sebseb7/cryptoknight_cc/wiki/UltraNote-(XUN))<br>
-
-**Software Miners**
-1. [XMR-stak](#)
-2. [XMRig](#)
-3. [Cast-XMR](#)
-4. [SRB-miner](#)
-5. [CCminer-cryptonight](#)
-6. [BitTube-miner](#)
-7. [Alloy-miner](#)
-8. [Arto-miner](#)
-9. [Stellite-miner](#)
