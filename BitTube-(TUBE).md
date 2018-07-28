@@ -45,6 +45,26 @@ XMR-stak<br>
 https://github.com/fireice-uk/xmr-stak/releases<br>
 https://github.com/fireice-uk/xmr-stak/releases/latest<br>
 
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
+
+xmrigCC<br>
+https://github.com/Bendr0id/xmrigCC/releases<br>
+https://github.com/Bendr0id/xmrigCC/releases/latest<br>
+
+xmrigCC-amd<br>
+https://github.com/Bendr0id/xmrigCC-amd/releases<br>
+https://github.com/Bendr0id/xmrigCC-amd/releases/latest<br>
+
 ## BitTube Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_TUBE&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_TUBE&ref=620) (LTC pair)<br>
