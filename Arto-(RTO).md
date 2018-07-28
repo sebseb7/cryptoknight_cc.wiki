@@ -24,8 +24,12 @@ Since first mined -> 90 seconds x 20 blocks = 30 minutes (+-20% depends on netwo
 [Releases-GUI-Wallet](https://github.com/artocash/artowallet/releases)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+RTO-stak<br>
+https://github.com/artocash/arto-miner/releases<br>
 
 ## Arto Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_RTO&ref=620) (BTC pair)<br>
