@@ -24,8 +24,29 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Releases-GUI-Wallet](https://github.com/masari-project/masari-wallet-gui/releases)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Masari Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_MSR&ref=620) (BTC pair)<br>
