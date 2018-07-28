@@ -30,7 +30,16 @@ Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on networ
 [Releases-GUI-Wallet](https://github.com/ipbc-dev/bittube-wallet-gui/releases)<br>
 
 ## Compatible Software Miners
-[BitTube Miner](https://github.com/ipbc-dev/bittube-miner/releases)<br>
+BitTube-miner<br>
+https://github.com/ipbc-dev/bittube-miner/releases<br>
+
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
 
 ## BitTube Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_TUBE&ref=620) (BTC pair)<br>
