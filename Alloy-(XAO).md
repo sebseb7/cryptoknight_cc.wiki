@@ -29,6 +29,10 @@ https://bitcointalk.org/index.php?topic=3167363.0<br>
 XAO-stak<br>
 https://github.com/alloyproject/alloy/releases<br>
 
+BXBminer<br>
+https://bitcointalk.org/index.php?topic=4496108.0<br>
+https://github.com/BixBite-project/bxb-miner/releases<br>
+
 ## Alloy Exchanges
 [Altex Exchange](https://altex.exchange/markets&pair=BTC_XAO&ref=620) (BTC pair)<br>
 [Altex Exchange](https://altex.exchange/markets&pair=LTC_XAO&ref=620) (LTC pair)<br>
