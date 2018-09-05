@@ -29,13 +29,31 @@ Since first mined -> 2 minutes x 18 blocks = 36 minutes (+-20% depends on networ
 [Windows-Wallet-64bit](https://github.com/electroneum/electroneum/releases/download/v2.1.0.0/electroneum-win-x64-v2.1.0.0.zip)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Electroneum Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_ETN&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_ETN&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_ETN&ref=620) (XMR pair)<br>
 [Cryptopia](https://www.cryptopia.co.nz/Exchange?market=ETN_BTC)<br>
 [KuCoin](https://www.kucoin.com/#/trade.pro/ETN-BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-ETN)<br>
