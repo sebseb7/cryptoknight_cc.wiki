@@ -2,24 +2,30 @@
 
 ## Short Information
 Mining Algorithm: Cryptonight-Heavy<br>
-[Haven Mining Pool](http://cryptoknight.cc/haven/)<br>
-Supply: 18,400,000 coins before tail emission<br>
-Blocktime: 120 seconds<br>
+[RyoCurrency Mining Pool](http://cryptoknight.cc/ryo/)<br>
+Supply: 88,188,888 coins in 20 years<br>
+Blocktime: 240 seconds<br>
 Maturity depth: 60 blocks<br>
 Estimate balance get unlocked:<br>
-Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on network)<br>
-[RyoCurrency Website](https://havenprotocol.com/)<br>
-[RyoCurrency Whitepaper](https://havenprotocol.com/static/media/haven_protocol_whitepaper.61e75a42.pdf)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2989487.0)<br>
-[RyoCurrency Discord server](https://discord.gg/vWQ2GZX)<br>
-[RyoCurrency Source code](https://github.com/havenprotocol)<br>
-[RyoCurrency Blockchain explorer](https://explorer.havenprotocol.com/)<br>
-[RyoCurrency Twitter](https://twitter.com/HavenProtocol)<br>
-[RyoCurrency Telegram](https://t.me/joinchat/HiBY_0WaUTuXMYjQEPUkTA)<br>
-[RyoCurrency Market-cap](https://coinmarketcap.com/currencies/haven-protocol/)<br>
+Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on network)<br>
+[RyoCurrency Website](https://ryo-currency.com/)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=4413010.0)<br>
+[RyoCurrency Discord server](https://discord.gg/GFQmFtx) (EN)<br>
+[RyoCurrency Discord server](https://discord.gg/5P72X65) (RU)<br>
+[RyoCurrency Source code](https://github.com/ryo-currency)<br>
+[RyoCurrency Blockchain explorer](http://explorer.ryo-currency.com/)<br>
+[RyoCurrency Facebook](https://www.facebook.com/RyoCurrency/)<br>
+[RyoCurrency Medium](https://medium.com/@ryo.currency)<br>
+[RyoCurrency Reddit](https://www.reddit.com/r/ryocurrency/)<br>
+[RyoCurrency Twitter](https://twitter.com/RyocurrencyO)<br>
+[RyoCurrency Telegram](https://t.me/ryo_currency) (News Only)<br>
+[RyoCurrency Telegram](https://t.me/ryocurrency) (EN)<br>
+[RyoCurrency Telegram](https://t.me/ryocurrency_ru) (RU)<br>
+[RyoCurrency VK-group](https://vk.com/ryo_currency)<br>
+[RyoCurrency Wallet address generator](https://ryo-currency.com/paper-wallet/)<br>
 
 ## RyoCurrency Wallet
-[Releases-Wallet](https://github.com/havenprotocol/haven/releases/)<br>
+[Releases-Wallet](https://ryo-currency.com/#downloads)<br>
 
 ## Compatible Software Miners
 SRBminer<br>
@@ -51,7 +57,7 @@ https://bitcointalk.org/index.php?topic=4496108.0<br>
 https://github.com/BixBite-project/bxb-miner/releases<br>
 
 ## RyoCurrency Exchanges
-[PalitanX](https://palitanx.com/exchange/BTC-XHV) (BTC pair)<br>
-[PalitanX](https://palitanx.com/exchange/CIV-XHV) (CIV pair)<br>
-[SouthXchange](https://www.southxchange.com/Market/Book/XHV/BTC)<br>
-[TradeOgre](https://tradeogre.com/exchange/BTC-XHV)<br>
+[Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=RYO_BTC) (BTC Pair)<br>
+[Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=RYO_LTC) (LTC Pair)<br>
+[Cryptopia](https://www.cryptopia.co.nz/Exchange/?market=RYO_DOGE) (DOGE Pair)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-RYO)<br>
