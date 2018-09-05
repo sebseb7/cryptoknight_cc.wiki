@@ -15,6 +15,7 @@
 ~ [LOK](https://github.com/sebseb7/cryptoknight_cc/wiki/Loki-(LOK))<br>
 ~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
+~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
 
 * Cryptonight_Lite_V7<br>
@@ -39,5 +40,4 @@
 ~ [EDL](https://github.com/sebseb7/cryptoknight_cc/wiki/EDollar-(EDL))<br>
 ~ [ETN](https://github.com/sebseb7/cryptoknight_cc/wiki/Electroneum-(ETN))<br>
 ~ [KRB](https://github.com/sebseb7/cryptoknight_cc/wiki/Karbo-(KRB))<br>
-~ [QWC](https://github.com/sebseb7/cryptoknight_cc/wiki/Qwertycoin-(QWC))<br>
 ~ [SUMO](https://github.com/sebseb7/cryptoknight_cc/wiki/Sumokoin-(SUMO))<br>
