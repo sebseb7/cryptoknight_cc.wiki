@@ -19,9 +19,7 @@ Since first mined -> 0.5 minutes x 40 blocks = 20 minutes (+-20% depends on netw
 [Turtlecoin Medium](https://medium.com/@turtlecoin)<br>
 
 ## Turtlecoin Wallet
-[Linux-GUI-Wallet](https://github.com/turtlecoin/turtle-wallet-go/releases/download/0.20/TurtleCoin-Nest-0.20-Linux.tar.gz)<br>
-[MacOS-GUI-Wallet](https://github.com/turtlecoin/turtle-wallet-go/releases/download/0.20/TurtleCoin-Nest-0.20-Mac.zip)<br>
-[Windows-GUI-Wallet](https://github.com/turtlecoin/turtle-wallet-go/releases/download/0.20/TurtleCoin-Nest-0.20-Windows.zip)<br>
+[Releases-GUI-Wallet](https://github.com/turtlecoin/turtle-wallet-go/releases)<br>
 
 ## Compatible Software Miners
 SRBminer<br>
