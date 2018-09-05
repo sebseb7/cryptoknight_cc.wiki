@@ -23,17 +23,32 @@ Since first mined -> 175 seconds x 20 blocks = 58 minutes (+-15% depends on netw
 
 ## Iridium Wallet
 [Releases-Wallet](https://github.com/iridiumdev/iridium-wallet/releases)<br>
-[Linux-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.linux.AppImage)<br>
-[MacOS-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.MacOs.zip)<br>
-[Windows-Wallet](https://github.com/iridiumdev/iridium-wallet/releases/download/v4.0.1/Iridium_Wallet.4.0.1.Windows.zip)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Iridium Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_IRD&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_IRD&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_IRD&ref=620) (XMR pair)<br>
 [Crex24](https://crex24.com/exchange/IRD-BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-IRD)<br>
