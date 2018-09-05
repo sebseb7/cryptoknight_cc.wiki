@@ -22,12 +22,30 @@ Since first mined -> 2 minutes x 100 blocks = 200 minutes (+-20% depends on netw
 [Releases-GUI-Wallet](https://github.com/Bitcoinote/Bitcoinote-GUI-Wallet/releases)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## BitcoinNote Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_BTCN&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_BTCN&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_BTCN&ref=620) (XMR pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/BTCN/BTC) (BTC pair)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/BTCN/ETH) (ETHpair)<br>
