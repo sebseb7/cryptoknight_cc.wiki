@@ -1,4 +1,4 @@
-[![IPBCrocks](http://lone-chamois.com/cryptoknight/IPBCrocks.jpg)](https://ipbc.rocks/ "IPBC Rocks")
+[![IPBCrocks](http://lone-chamois.com/cryptoknight/IPBC-Rocks.jpg)](https://ipbc.rocks/ "IPBC Rocks")
 
 ## Short Information
 Mining Algorithm: Cryptonight-Saber<br>
