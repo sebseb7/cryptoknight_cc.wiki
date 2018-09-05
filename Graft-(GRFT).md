@@ -25,20 +25,35 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Graft Market-cap](https://coinmarketcap.com/currencies/graft/)<br>
 
 ## Graft Wallet
-[Releases-Application](https://www.graft.network/graft-applications/)<br>
-[Linux-Wallet](https://github.com/graft-project/GraftNetwork/archive/master.zip)<br>
-[Mac-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/GraftWallet.dmg)<br>
-[Windows-Wallet](https://s3-sa-east-1.amazonaws.com/graftbuilds/GraftWallet.exe)<br>
-[Mobile-Wallet (iOS)](https://itunes.apple.com/us/app/graft-cryptopay-wallet/id1354423228?mt=8)<br>
-[Mobile-Wallet (Android)](https://play.google.com/store/apps/details?id=org.graft.wallet)<br>
+[Releases-Wallet-Application](https://www.graft.network/graft-applications/)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Graft Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_GRFT&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_GRFT&ref=620) (XMR pair)<br>
+[Cryptopia](https://www.cryptopia.co.nz/Exchange?market=GRFT_BTC)<br>
 [PalitanX](https://palitanx.com/exchange/BTC-GRFT) (BTC pair)<br>
 [PalitanX](https://palitanx.com/exchange/CIV-GRFT) (CIV pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-GRFT)<br>
