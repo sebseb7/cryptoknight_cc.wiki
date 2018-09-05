@@ -61,5 +61,5 @@ https://bitcointalk.org/index.php?topic=4496108.0<br>
 https://github.com/BixBite-project/bxb-miner/releases<br>
 
 ## Loki Exchanges
-[Cryptopia](https://www.cryptopia.co.nz/Exchange?market=LOKI_BTC)
-[TradeOgre](https://tradeogre.com/exchange/BTC-LOKI)
+[Cryptopia](https://www.cryptopia.co.nz/Exchange?market=LOKI_BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-LOKI)<br>
