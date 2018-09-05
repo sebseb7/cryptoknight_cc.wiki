@@ -28,4 +28,5 @@ Null<br>
 Null<br>
 
 ## Loki Exchanges
+[Cryptopia](https://www.cryptopia.co.nz/Exchange?market=LOKI_BTC)
 [TradeOgre](https://tradeogre.com/exchange/BTC-LOKI)
