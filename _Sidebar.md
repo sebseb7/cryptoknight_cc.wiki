@@ -2,6 +2,7 @@
 
 **Coin list**
 * Cryptonight_Custom<br>
+~ [IPBC](https://github.com/sebseb7/cryptoknight_cc/wiki/IPBC-Rocks-(IPBC))<br>
 ~ [ITA](https://github.com/sebseb7/cryptoknight_cc/wiki/Italocoin-(ITA))<br>
 ~ [MSR](https://github.com/sebseb7/cryptoknight_cc/wiki/Masari-(MSR))<br>
 ~ [RTO](https://github.com/sebseb7/cryptoknight_cc/wiki/Arto-(RTO))<br>
