@@ -21,20 +21,11 @@ Since first mined -> 2 minutes x 30 blocks = 60 minutes (+-15% depends on networ
 
 ## Loki Wallet
 [Loki-Wallet-Releases](https://github.com/loki-project/loki/releases)<br>
-[Loki-CLI-Wallet-Mac_64bit](https://github.com/loki-project/loki/releases/download/0.1.0/lokid-mac64-v0.1.0.zip)<br>
-[Loki-CLI-Wallet-Unix_64bit](https://github.com/loki-project/loki/releases/download/0.1.0/lokid-unix64-v0.1.0.zip)<br>
-[Loki-CLI-Wallet-Windows_64bit](https://github.com/loki-project/loki/releases/download/0.1.0/lokid-win64-v0.1.0.zip)<br>
-
 [Loki-GUI-Wallet-Releases](https://github.com/loki-project/loki-gui/releases)<br>
-[Loki-GUI-Wallet-Linux_64bit](https://github.com/loki-project/loki-gui/releases/download/0.1.0/loki-gui-ubuntu64-v0.1.0.zip)<br>
-[Loki-GUI-Wallet-Mac_64bit](https://github.com/loki-project/loki-gui/releases/download/0.1.0/loki-gui-mac64-v0.1.0.zip)<br>
-[Loki-GUI-Wallet-Windows_64bit](https://github.com/loki-project/loki-gui/releases/download/0.1.0/loki-gui-win64-v0.1.0.zip)<br>
 
 ## Compatible Software Miners
 Null<br>
 Null<br>
 
 ## Loki Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_LOKI&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_LOKI&ref=620) (XMR pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-LOKI)
