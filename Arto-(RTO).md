@@ -44,8 +44,5 @@ https://github.com/xmrig/xmrig-nvidia/releases<br>
 https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Arto Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_RTO&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_RTO&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_RTO&ref=620) (XMR pair)<br>
 [MapleChange](https://www.maplechange.com/markets/rtobtc)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-RTO)<br>
