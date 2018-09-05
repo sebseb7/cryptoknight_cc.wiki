@@ -21,15 +21,31 @@ Since first mined -> 1 minutes x 10 blocks = 10 minutes (+-25% depends on networ
 
 ## Elya Wallet
 [Releases-Wallet](https://github.com/elyacoin/elyacoinwallet/releases/)<br>
-[Windows-Wallet](https://github.com/elyacoin/elyacoinwallet/releases/download/v.1.2.3/Elyacoin-setup.exe)<br>
-[Ubuntu-Wallet](https://github.com/elyacoin/elyacoinwallet/releases/download/v.1.2.2/Elyacoin.exe)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Elya Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_ELYA&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_ELYA&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_ELYA&ref=620) (XMR pair)<br>
 [Stocks Exchange](https://stocks.exchange/trade/ELYA/BTC)<br>
