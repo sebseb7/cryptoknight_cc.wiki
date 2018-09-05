@@ -49,9 +49,6 @@ https://github.com/xmrig/xmrig-nvidia/releases<br>
 https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Masari Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_MSR&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_MSR&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_MSR&ref=620) (XMR pair)<br>
 [SouthXchange](https://www.southxchange.com/Market/Book/MSR/BTC)<br>
 [Stocks Ecxhange](https://stocks.exchange/trade/MSR/BTC)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-MSR)<br>
