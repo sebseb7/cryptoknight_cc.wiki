@@ -3,7 +3,7 @@
 ## Short Information
 Mining Algorithm: Cryptonight-Saber<br>
 [IPBCrocks Mining Pool](http://cryptoknight.cc/ipbcrocks/)<br>
-Supply: 1,000,000,000<br>
+Supply: 250,000,000<br>
 Blocktime: 120 seconds<br>
 Maturity depth: 10 blocks<br>
 Estimate balance get unlocked:<br>
