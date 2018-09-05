@@ -22,20 +22,33 @@ Since first mined -> 4 minutes x 60 blocks = 240 minutes (+-15% depends on netwo
 
 ## Sumo Wallet
 [Release-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases)<br>
-[Windows-64bit-GUI-Wallet-Installer](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w64install.exe)<br>
-[Windows-64bit-GUI-Wallet-Zip](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w64.zip)<br>
-[Windows-32bit-GUI-Wallet-Installer](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w32install.exe)<br>
-[Windows-32bit-GUI-Wallet-Zip](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-w32.zip)<br>
-[Mac-OS_X-64bit-GUI-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4.dmg)<br>
-[Linux-64bit-GUI-Wallet](https://github.com/sumoprojects/SumoGUIWallet/releases/download/v0.0.4/Sumokoin_GUI_Wallet-v0.0.4-Linux-x64.tar.bz2) (tested on Ubuntu 16.04/17.04, Mint 18.2 Cinnamon, Fedora 26)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Sumo Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_SUMO&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_SUMO&ref=620) (XMR pair)<br>
 [Cryptopia](https://www.cryptopia.co.nz/Exchange?market=SUMO_BTC)<br>
 [LiveCoin](https://www.livecoin.net/en/trade/index?currencyPair=SUMO%2FBTC) (BTC pair)<br>
 [LiveCoin](https://www.livecoin.net/en/trade/index?currencyPair=SUMO%2FETH) (ETH pair)<br>
