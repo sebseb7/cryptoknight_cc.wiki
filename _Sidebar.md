@@ -16,7 +16,6 @@
 ~ [NBR](https://github.com/sebseb7/cryptoknight_cc/wiki/Niobio-Cash-(NBR))<br>
 ~ [OMB](https://github.com/sebseb7/cryptoknight_cc/wiki/Ombre-(OMB))<br>
 ~ [SOLACE](https://github.com/sebseb7/cryptoknight_cc/wiki/Solace-(SOLACE))<br>
-~ [XRN](https://github.com/sebseb7/cryptoknight_cc/wiki/Saronite-(XRN))<br>
 
 * Cryptonight_Lite_V7<br>
 ~ [AEON](https://github.com/sebseb7/cryptoknight_cc/wiki/Aeon-(AEON))<br>
