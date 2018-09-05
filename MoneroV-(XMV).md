@@ -24,7 +24,7 @@ Since first mined -> 2 minutes x 60 blocks = 120 minutes (+-15% depends on netwo
 [Windows-CLI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-cli-win64-0.13.zip)<br>
 [Windows-GUI-Wallet-64bit](https://build.monerov.org/downloads/hayek/monerov-wallet-gui-win64-0.13.zip)<br>
 
-**Public RPC Daemon:** 5.199.161.136:9538<br>
+**Public RPC Daemon:** `address: 5.199.161.136` `port: 9538`<br>
 `./monerov-wallet-cli --daemon-address 5.199.161.136:9538`<br>
 
 ## Compatible Software Miners
