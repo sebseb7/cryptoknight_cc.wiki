@@ -1,7 +1,7 @@
 [![IPBCrocks](http://lone-chamois.com/cryptoknight/IPBC-Rocks.jpg)](https://ipbc.rocks/ "IPBC Rocks")
 
 ## Short Information
-Mining Algorithm: Cryptonight-Saber<br>
+Mining Algorithm: Cryptonight-Saber (Tube Cryptonight-Heavy)<br>
 [IPBCrocks Mining Pool](http://cryptoknight.cc/ipbcrocks/)<br>
 Supply: 250,000,000<br>
 Blocktime: 120 seconds<br>
