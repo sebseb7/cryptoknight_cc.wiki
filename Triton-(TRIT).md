@@ -21,11 +21,30 @@ Since first mined -> 3 minutes x 30 blocks = 90 minutes (+-15% depends on networ
 [Releases-Wallet](https://github.com/Triton-io/triton-wallet/releases)<br>
 
 ## Compatible Software Miners
-Null<br>
-Null<br>
+SRBminer<br>
+http://www.srbminer.com/<br>
+https://bitcointalk.org/index.php?topic=3167363.0<br>
+
+CastXMR<br>
+http://www.gandalph3000.com/<br>
+http://www.gandalph3000.com/download/<br>
+
+XMR-stak<br>
+https://github.com/fireice-uk/xmr-stak/releases<br>
+https://github.com/fireice-uk/xmr-stak/releases/latest<br>
+
+XMRig<br>
+https://github.com/xmrig/xmrig/releases<br>
+https://github.com/xmrig/xmrig/releases/latest<br>
+
+XMRig-amd<br>
+https://github.com/xmrig/xmrig-amd/releases<br>
+https://github.com/xmrig/xmrig-amd/releases/latest<br>
+
+XMRig-nvidia<br>
+https://github.com/xmrig/xmrig-nvidia/releases<br>
+https://github.com/xmrig/xmrig-nvidia/releases/latest<br>
 
 ## Triton Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_TRIT&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_TRIT&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_TRIT&ref=620) (XMR pair)<br>
 [Crex24](https://crex24.com/exchange/TRIT-BTC)<br>
+[TradeOgre](https://tradeogre.com/exchange/BTC-TRIT)<br>
