@@ -46,7 +46,4 @@ https://bitcointalk.org/index.php?topic=4496108.0<br>
 https://github.com/BixBite-project/bxb-miner/releases<br>
 
 ## Alloy Exchanges
-[Altex Exchange](https://altex.exchange/markets&pair=BTC_XAO&ref=620) (BTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=LTC_XAO&ref=620) (LTC pair)<br>
-[Altex Exchange](https://altex.exchange/markets&pair=XMR_XAO&ref=620) (XMR pair)<br>
 [TradeOgre](https://tradeogre.com/exchange/BTC-XAO)<br>
