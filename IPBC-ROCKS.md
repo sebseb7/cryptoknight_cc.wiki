@@ -8,19 +8,15 @@ Blocktime: 120 seconds<br>
 Maturity depth: 10 blocks<br>
 Estimate balance get unlocked:<br>
 Since first mined -> 2 minutes x 10 blocks = 20 minutes (+-20% depends on network)<br>
-[IPBCrocks Website](https://coin.bit.tube/)<br>
-[IPBCrocks Whitepaper](https://coin.bit.tube/whitepaper.pdf)<br>
-[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=2856278.0)<br>
-[IPBCrocks Source code](https://github.com/ipbc-dev)<br>
-[IPBCrocks Blockchain explorer](https://seed1.bit.tube/)<br>
-[IPBCrocks Twitter](https://twitter.com/BitTubeApp)<br>
-[IPBCrocks Facebook](https://www.facebook.com/pg/bit.tube.official)<br>
-[IPBCrocks Discord server](https://discord.gg/6j4swzy)<br>
-[IPBCrocks Telegram](https://t.me/ipbcenglish)<br>
+[IPBCrocks Website](https://ipbc.rocks/)<br>
+[Bitcointalk forum announcement thread](https://bitcointalk.org/index.php?topic=4754873.0)<br>
+[IPBCrocks Source code](https://github.com/IPBCrocks)<br>
+[IPBCrocks Blockchain explorer](https://explorer.ipbc.rocks/)<br>
+[IPBCrocks Twitter](https://twitter.com/IpbcR)<br>
+[IPBCrocks Discord server](https://discord.gg/g7cZmJ9)<br>
 
 ## IPBCrocks Wallet
-[Releases-CLI-Wallet](https://github.com/ipbc-dev/bittube/releases)<br>
-[Releases-GUI-Wallet](https://github.com/ipbc-dev/bittube-wallet-gui/releases)<br>
+[Releases-CLI-GUI-Wallet](https://github.com/IPBCrocks/ipbc/releases)<br>
 
 ## Compatible Software Miners
 BitTube-miner<br>
